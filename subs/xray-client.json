@@ -16,7 +16,223 @@
  ],
  "outbounds": [
   {
-   "tag": "#1 🇺🇸 US | GTHost AS63023 | ↓113.9 ↑96.5Mbps | 38.64.138.187 | RES·Flag",
+   "tag": "#1 🇺🇸 US | GTHost AS63023 | ↓49.0 ↑17.8Mbps | 38.128.66.32 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.128.66.32",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#2 🇺🇸 US | GTHost AS63023 | ↓46.2 ↑16.6Mbps | 216.106.178.169 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "216.106.178.169",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#3 🇺🇸 US | Datacamp AS60068 | ↓44.5 ↑29.7Mbps | 156.146.38.169 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "156.146.38.169",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#4 🇺🇸 US | Datacamp AS60068 | ↓43.8 ↑30.2Mbps | 156.146.38.168 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "156.146.38.168",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#5 🇺🇸 US | GTHost AS63023 | ↓43.6 ↑14.5Mbps | 38.128.66.249 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.128.66.249",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#6 🇺🇸 US | Datacamp AS60068 | ↓42.7 ↑30.1Mbps | 156.146.38.170 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "156.146.38.170",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#7 🇺🇸 US | GTHost AS63023 | ↓41.6 ↑13.8Mbps | 38.64.138.135 | RES·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.64.138.135",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#8 🇺🇸 US | Psychz Networks AS40676 | ↓38.1 ↑29.1Mbps | 199.71.214.201 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "108.181.88.2",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "6yzcGxLalx0T"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#9 🇺🇸 US | Ryamer AS400587 | ↓34.2 ↑14.0Mbps | 121.127.34.173 | RES·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "121.127.34.173",
+      "port": 8443,
+      "users": [
+       {
+        "id": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "xhttp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.npr.org",
+     "publicKey": "gigs7o2PgWAfVJ71s9PzfajxE9a2T91vjtaAcx3-800",
+     "shortId": "73569317",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    },
+    "xhttpSettings": {
+     "path": "/api/v6/media/f840a19a/",
+     "mode": "auto",
+     "host": "www.npr.org"
+    }
+   }
+  },
+  {
+   "tag": "#10 🇺🇸 US | GTHost AS63023 | ↓33.8 ↑17.9Mbps | 67.220.73.167 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "67.220.73.247",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DGjtV63aPW3E"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#11 🇺🇸 US | GTHost AS63023 | ↓31.2 ↑30.5Mbps | 38.64.138.187 | RES·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
@@ -46,54 +262,7 @@
    }
   },
   {
-   "tag": "#2 🇺🇸 US | GTHost AS63023 | ↓106.1 ↑85.9Mbps | 162.251.60.97 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "162.251.60.97",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#3 🇺🇸 US | GTHost AS63023 | ↓56.8 ↑?Mbps | 67.220.73.167 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "67.220.73.247",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "DGjtV63aPW3E"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#4 🇺🇸 US | Contabo AS40021 | ↓51.8 ↑1.9Mbps | 207.244.243.12 | DC·Clean",
+   "tag": "#12 🇺🇸 US | Contabo AS40021 | ↓30.7 ↑22.1Mbps | 207.244.243.12 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -126,17 +295,18 @@
    }
   },
   {
-   "tag": "#5 🇺🇸 US | G-Core Labs AS199524 | ↓49.7 ↑29.0Mbps | 176.126.122.82 | RES·Clean",
-   "protocol": "vless",
+   "tag": "#13 🇺🇸 US | GTHost AS63023 | ↓30.4 ↑15.8Mbps | 38.128.66.212 | DC·Flag",
+   "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "104.18.12.225",
-      "port": 443,
+      "address": "38.128.66.212",
+      "port": 1270,
       "users": [
        {
-        "id": "48bec683-7bcf-44e9-9abb-4d287fd1c752",
-        "encryption": "none"
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
        }
       ]
      }
@@ -146,30 +316,25 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "grpc",
+    "network": "tcp",
     "security": "tls",
     "tlsSettings": {
-     "serverName": "a1015.afl7t8f.com",
-     "insecure": true,
-     "fingerprint": "chrome"
-    },
-    "grpcSettings": {
-     "serviceName": "f90349a7ff1fc988bf3f07654ba096e4",
-     "multiMode": false
+     "serverName": "xmfhlpy.com",
+     "insecure": true
     }
    }
   },
   {
-   "tag": "#6 🇺🇸 US | IONOS SE AS8560 | ↓48.3 ↑26.0Mbps | 69.48.201.136 | DC·Flag",
+   "tag": "#14 🇺🇸 US | Newserverlife AS49791 | ↓30.3 ↑?Mbps | 38.107.232.36 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "69.48.201.136",
-      "port": 30016,
+      "address": "3h-unitedstates1.09vpn.com",
+      "port": 80,
       "users": [
        {
-        "id": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
+        "id": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
         "encryption": "none"
        }
       ]
@@ -183,15 +348,126 @@
     "network": "ws",
     "security": "none",
     "wsSettings": {
-     "path": "/usserver",
+     "path": "/vless/",
      "headers": {
-      "Host": "uspanel.unixzone.us"
+      "Host": "3h-unitedstates1.09vpn.com"
      }
     }
    }
   },
   {
-   "tag": "#7 🇺🇸 US | GTHost AS63023 | ↓46.1 ↑70.7Mbps | 38.128.66.241 | DC·Flag",
+   "tag": "#15 🇺🇸 US | Datacamp AS212238 | ↓28.8 ↑16.6Mbps | 37.19.198.160 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "37.19.198.160",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#16 🇺🇸 US | GTHost AS63023 | ↓28.7 ↑16.0Mbps | 38.64.138.135 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.64.138.135",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#17 🇺🇸 US | GTHost AS63023 | ↓28.5 ↑18.4Mbps | 67.220.73.178 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "67.220.73.178",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#18 🇺🇸 US | GTHost AS63023 | ↓28.4 ↑23.3Mbps | 162.251.60.97 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "162.251.60.97",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#19 🇺🇸 US | GTHost AS63023 | ↓28.4 ↑15.8Mbps | 162.251.61.46 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "162.251.61.46",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#20 🇺🇸 US | GTHost AS63023 | ↓28.2 ↑30.4Mbps | 38.128.66.241 | DC·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
@@ -221,127 +497,16 @@
    }
   },
   {
-   "tag": "#8 🇺🇸 US | GTHost AS63023 | ↓45.2 ↑16.1Mbps | 172.111.38.72 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "172.111.38.72",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#9 🇺🇸 US | GTHost AS63023 | ↓44.0 ↑26.7Mbps | 45.86.51.144 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "45.86.51.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#10 🇺🇸 US | GTHost AS63023 | ↓43.6 ↑62.6Mbps | 38.128.66.249 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.128.66.249",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#11 🇺🇸 US | GTHost AS63023 | ↓42.0 ↑18.5Mbps | 67.220.95.49 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "67.220.95.49",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#12 🇺🇸 US | Datacamp AS212238 | ↓41.9 ↑26.6Mbps | 149.40.57.133 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "149.40.57.133",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#13 🇺🇸 US | IONOS SE AS8560 | ↓41.8 ↑25.6Mbps | 69.48.201.136 | DC·Flag",
+   "tag": "#21 🇺🇸 US | Baykov Ilya Sergeevich AS41745 | ↓28.1 ↑12.4Mbps | 45.138.100.248 | RES·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "uspanel.unixzone.us",
-      "port": 30016,
+      "address": "45.138.100.248",
+      "port": 10443,
       "users": [
        {
-        "id": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
+        "id": "ae908ff5-f749-402c-af25-e6e9aef4d6bb",
         "encryption": "none"
        }
       ]
@@ -352,82 +517,12 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "ws",
-    "security": "none",
-    "wsSettings": {
-     "path": "/usserver",
-     "headers": {
-      "Host": "uspanel.unixzone.us"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#14 🇺🇸 US | Datacamp AS212238 | ↓40.7 ↑24.9Mbps | 37.19.198.243 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "37.19.198.243",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#15 🇺🇸 US | Datacamp AS212238 | ↓40.6 ↑24.4Mbps | 37.19.198.236 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "37.19.198.236",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#16 🇺🇸 US | GTHost AS63023 | ↓37.7 ↑?Mbps | 38.64.138.135 | RES·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.64.138.135",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
     "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
+    "security": "none"
    }
   },
   {
-   "tag": "#17 🇺🇸 US | Datacamp AS212238 | ↓37.4 ↑24.2Mbps | 37.19.198.244 | DC·Flag",
+   "tag": "#22 🇺🇸 US | Datacamp AS212238 | ↓27.9 ↑15.8Mbps | 37.19.198.244 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -444,15 +539,15 @@
    }
   },
   {
-   "tag": "#18 🇺🇸 US | Washington DC AS63023 | ↓37.2 ↑25.8Mbps | 185.230.230.142 | DC·Flag",
+   "tag": "#23 🇺🇸 US | Datacamp AS212238 | ↓27.7 ↑16.6Mbps | 37.19.198.236 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "185.230.230.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "address": "37.19.198.236",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
      }
     ]
    },
@@ -461,50 +556,16 @@
    }
   },
   {
-   "tag": "#19 🇺🇸 US | OVH AS16276 | ↓36.4 ↑12.7Mbps | 135.148.42.13 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "135.148.42.13",
-      "port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#20 🇺🇸 US | Wedeploy AS210699 | ↓36.0 ↑22.0Mbps | 200.102.179.179 | DC·Clean",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "200.102.179.179",
-      "port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#21 🇨🇦 CA → 🇦🇺 AU | The Constant AS20473 | ↓34.3 ↑5.9Mbps | 45.76.115.243 | DC·Clean",
+   "tag": "#24 🇺🇸 US | GTHost AS63023 | ↓26.7 ↑12.2Mbps | 38.107.226.5 | RES·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "23.162.200.198",
-      "port": 18000,
+      "address": "38.107.226.5",
+      "port": 1270,
       "users": [
        {
-        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
         "security": "auto",
         "alterId": 0
        }
@@ -517,179 +578,15 @@
    },
    "streamSettings": {
     "network": "tcp",
-    "security": "none"
-   }
-  },
-  {
-   "tag": "#22 🇺🇸 US | Psychz Networks AS40676 | ↓34.0 ↑19.7Mbps | 199.71.214.201 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "108.181.88.2",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "6yzcGxLalx0T"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#23 🇺🇸 US | Datacamp AS60068 | ↓33.8 ↑22.7Mbps | 156.146.38.170 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "156.146.38.170",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#24 🇺🇸 US | Datacamp AS212238 | ↓33.0 ↑26.2Mbps | 149.40.57.135 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "149.40.57.135",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#25 🇺🇸 US | GTHost AS63023 | ↓32.8 ↑15.2Mbps | 38.91.100.39 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.91.100.39",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#26 🇺🇸 US | Datacamp AS60068 | ↓32.7 ↑22.0Mbps | 156.146.38.168 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "156.146.38.168",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#27 🇺🇸 US | Clouvider AS62240 | ↓31.9 ↑11.4Mbps | 45.144.112.55 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "45.144.112.55",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "chrome",
-     "spiderX": ""
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
     }
    }
   },
   {
-   "tag": "#28 🇺🇸 US | Datacamp AS212238 | ↓31.5 ↑26.3Mbps | 149.40.57.134 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "149.40.57.134",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#29 🇺🇸 US | Clouvider AS62240 | ↓31.4 ↑12.1Mbps | 185.195.57.174 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.74",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "ios",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#30 🇺🇸 US | Baykov Ilya Sergeevich AS41745 | ↓31.2 ↑18.6Mbps | 45.138.100.248 | RES·Flag",
+   "tag": "#25 🇺🇸 US | Baykov Ilya Sergeevich AS41745 | ↓26.0 ↑12.5Mbps | 45.138.100.248 | RES·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -720,84 +617,7 @@
    }
   },
   {
-   "tag": "#31 🇺🇸 US | GTHost AS63023 | ↓31.1 ↑15.8Mbps | 142.202.48.87 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "142.202.48.87",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#32 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓30.8 ↑25.2Mbps | 134.195.198.212 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "134.195.198.163",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PmCqK98WqhSC"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#33 🇺🇸 US | GTHost AS63023 | ↓29.9 ↑15.8Mbps | 38.107.226.5 | RES·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.107.226.5",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#34 🇨🇦 CA | iWeb Technologies AS32613 | ↓29.9 ↑1.4Mbps | 184.107.106.78 | ?",
+   "tag": "#26 🇨🇦 CA | iWeb Technologies AS32613 | ↓25.4 ↑14.5Mbps | 2607:f748:… | ?",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -814,7 +634,41 @@
    }
   },
   {
-   "tag": "#35 🇨🇦 CA → 🇦🇺 AU | The Constant AS20473 | ↓29.9 ↑36.2Mbps | 45.76.115.243 | DC·Clean",
+   "tag": "#27 🇺🇸 US | DigitalOcean AS14061 | ↓25.2 ↑15.8Mbps | 138.197.89.234 | DC·Clean",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "138.197.89.234",
+      "port": 28960,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#28 🇺🇸 US | Datacamp AS212238 | ↓25.2 ↑17.4Mbps | 37.19.198.243 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "37.19.198.243",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#29 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓25.1 ↑12.2Mbps | 134.195.196.211 | ?",
    "protocol": "vmess",
    "settings": {
     "vnext": [
@@ -840,12 +694,12 @@
    }
   },
   {
-   "tag": "#36 🇺🇸 US | Datacamp AS212238 | ↓29.3 ↑11.8Mbps | 149.40.57.138 | DC·Flag",
+   "tag": "#30 🇺🇸 US | GTHost AS63023 | ↓25.1 ↑11.7Mbps | 45.86.51.144 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "149.40.57.138",
+      "address": "45.86.51.18",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -857,12 +711,12 @@
    }
   },
   {
-   "tag": "#37 🇨🇦 CA | Leaseweb Canada AS32613 | ↓28.5 ↑20.9Mbps | 184.107.106.77 | DC·Clean",
+   "tag": "#31 🇺🇸 US | OVH AS16276 | ↓25.1 ↑12.9Mbps | 135.148.42.13 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "184.107.106.77",
+      "address": "135.148.42.13",
       "port": 8388,
       "method": "aes-256-gcm",
       "password": "itzvpn@321"
@@ -874,16 +728,16 @@
    }
   },
   {
-   "tag": "#38 🇨🇦 CA | Regxa Company for AS215311 | ↓28.3 ↑?Mbps | 209.200.246.148 | DC·Flag",
+   "tag": "#32 🇺🇸 US | Baykov Ilya Sergeevich AS41745 | ↓24.7 ↑12.2Mbps | 185.95.231.156 | RES·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "209.200.246.148",
+      "address": "185.95.231.156",
       "port": 443,
       "users": [
        {
-        "id": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
+        "id": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
        }
@@ -898,123 +752,119 @@
     "network": "tcp",
     "security": "reality",
     "realitySettings": {
-     "serverName": "www.cloudflare.com",
-     "publicKey": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
-     "shortId": "f98843107912e782",
-     "fingerprint": "firefox",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#39 🇺🇸 US | Clouvider AS62240 | ↓27.7 ↑11.6Mbps | 45.144.112.55 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.168",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
+     "serverName": "www.apple.com",
+     "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+     "shortId": "a3a578ab",
      "fingerprint": "chrome",
      "spiderX": ""
     }
    }
   },
   {
-   "tag": "#40 🇺🇸 US | Clouvider AS62240 | ↓26.9 ↑19.1Mbps | 185.195.57.168 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.90",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "ios",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#41 🇺🇸 US | Clouvider AS62240 | ↓26.5 ↑11.8Mbps | 162.120.69.84 | RES·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.229",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "ios",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#42 🇺🇸 US | GTHost AS63023 | ↓26.1 ↑7.5Mbps | 38.99.82.140 | RES·Flag",
+   "tag": "#33 🇺🇸 US | GTHost AS63023 | ↓24.4 ↑11.5Mbps | 172.111.38.72 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "38.99.82.34",
+      "address": "172.111.38.72",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#34 🇺🇸 US | IONOS SE AS8560 | ↓24.3 ↑18.1Mbps | 69.48.201.136 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "uspanel.unixzone.us",
+      "port": 30016,
+      "users": [
+       {
+        "id": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "ws",
+    "security": "none",
+    "wsSettings": {
+     "path": "/usserver",
+     "headers": {
+      "Host": "uspanel.unixzone.us"
+     }
+    }
+   }
+  },
+  {
+   "tag": "#35 🇺🇸 US | Cogent Communications AS63023 | ↓23.7 ↑5.0Mbps | 38.22.17.197 | RES·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.22.17.197",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#36 🇺🇸 US | Wedeploy AS210699 | ↓23.4 ↑16.0Mbps | 200.102.179.179 | DC·Clean",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "200.102.179.179",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#37 🇺🇸 US | Psychz Networks AS40676 | ↓23.4 ↑16.0Mbps | 108.181.133.97 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "108.181.133.138",
       "port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "TyWIy6paiFUX"
+      "password": "H12pAAJYL"
      }
     ]
    },
@@ -1023,92 +873,7 @@
    }
   },
   {
-   "tag": "#43 🇺🇸 US | OVH AS16276 | ↓25.8 ↑11.3Mbps | 15.204.246.108 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "15.204.246.108",
-      "port": 8881,
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#44 🇺🇸 US | OVH AS16276 | ↓25.7 ↑22.8Mbps | 15.204.246.132 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "15.204.246.132",
-      "port": 7307,
-      "method": "aes-256-gcm",
-      "password": "FoOiGlkAA9yPEGP"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#45 🇺🇸 US | GTHost AS63023 | ↓25.6 ↑15.3Mbps | 193.151.160.141 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "193.151.160.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#46 🇺🇸 US | GTHost AS63023 | ↓25.3 ↑14.7Mbps | 185.215.132.144 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "185.215.132.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#47 🇺🇸 US | GTHost AS63023 | ↓25.2 ↑12.5Mbps | 169.197.140.247 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "169.197.140.247",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#48 🇺🇸 US | Clouvider AS62240 | ↓25.0 ↑17.6Mbps | 185.195.57.175 | DC·Flag",
+   "tag": "#38 🇺🇸 US | Clouvider AS62240 | ↓23.3 ↑12.3Mbps | 185.195.57.175 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -1141,7 +906,74 @@
    }
   },
   {
-   "tag": "#49 🇺🇸 US | GTHost AS63023 | ↓24.6 ↑13.7Mbps | 185.215.132.134 | DC·Flag",
+   "tag": "#39 🇺🇸 US | GTHost AS63023 | ↓23.1 ↑13.7Mbps | 67.220.73.204 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "67.220.73.204",
+      "port": 16016,
+      "users": [
+       {
+        "id": "814bd064-544d-4255-a070-5705c03f6da9",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.apple.com",
+     "publicKey": "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0",
+     "shortId": "48050fab",
+     "fingerprint": "firefox",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#40 🇺🇸 US | GTHost AS63023 | ↓22.9 ↑11.8Mbps | 167.88.63.99 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "167.88.63.99",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#41 🇺🇸 US | Washington DC AS63023 | ↓22.8 ↑16.9Mbps | 185.230.230.142 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "185.230.230.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#42 🇺🇸 US | GTHost AS63023 | ↓22.5 ↑14.3Mbps | 185.215.132.134 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -1158,29 +990,12 @@
    }
   },
   {
-   "tag": "#50 🇺🇸 US | OVH AS16276 | ↓24.5 ↑22.8Mbps | 15.204.246.111 | DC·Flag",
+   "tag": "#43 🇺🇸 US | Datacamp AS212238 | ↓22.4 ↑5.4Mbps | 149.40.57.134 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "15.204.246.111",
-      "port": 5498,
-      "method": "aes-256-gcm",
-      "password": "lGqs95QkFHo2NV"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#51 🇺🇸 US | GTHost AS63023 | ↓24.1 ↑15.4Mbps | 38.91.107.57 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.91.107.57",
+      "address": "149.40.57.134",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1192,244 +1007,7 @@
    }
   },
   {
-   "tag": "#52 🇺🇸 US | GTHost AS63023 | ↓22.8 ↑11.7Mbps | 167.17.69.171 | RES·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "167.17.69.171",
-      "port": 443,
-      "users": [
-       {
-        "id": "00144519-7e0d-476b-8d28-435576af9262",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.cloudflare.com",
-     "publicKey": "ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk",
-     "shortId": "0990d22f",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#53 🇺🇸 US | Cogent Communications AS63023 | ↓22.8 ↑10.7Mbps | 38.22.17.89 | RES·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.22.17.89",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#54 🇺🇸 US | Cogent Communications AS63023 | ↓22.4 ↑4.3Mbps | 38.22.17.129 | RES·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.22.17.129",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#55 🇺🇸 US | GTHost AS63023 | ↓22.1 ↑12.0Mbps | 38.91.107.19 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.91.107.19",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#56 🇺🇸 US | GTHost AS63023 | ↓22.1 ↑10.4Mbps | 38.121.43.18 | RES·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.121.43.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#57 🇺🇸 US | GTHost AS63023 | ↓21.9 ↑0.3Mbps | 167.88.63.99 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "167.88.63.99",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#58 🇺🇸 US | Clouvider AS62240 | ↓21.9 ↑6.4Mbps | 185.195.57.177 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.231",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "ios",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#59 🇺🇸 US | GTHost AS63023 | ↓21.8 ↑10.1Mbps | 172.111.36.147 | DC·Clean",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.111.36.147",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#60 🇺🇸 US | GTHost AS63023 | ↓21.6 ↑15.2Mbps | 38.91.100.16 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.91.100.16",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#61 🇺🇸 US | GTHost AS63023 | ↓21.5 ↑12.1Mbps | 172.111.36.123 | DC·Clean",
+   "tag": "#44 🇺🇸 US | GTHost AS63023 | ↓22.4 ↑11.4Mbps | 172.111.36.123 | DC·Clean",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -1446,42 +1024,12 @@
    }
   },
   {
-   "tag": "#62 🇺🇸 US | GTHost AS63023 | ↓21.4 ↑10.7Mbps | 172.111.36.126 | DC·Clean",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.111.36.126",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#63 🇺🇸 US | GTHost AS63023 | ↓21.3 ↑10.7Mbps | 66.163.125.120 | RES·Flag",
+   "tag": "#45 🇺🇸 US | Cogent Communications AS63023 | ↓22.4 ↑1.0Mbps | 38.22.17.219 | RES·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "66.163.125.120",
+      "address": "38.22.17.219",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1493,89 +1041,12 @@
    }
   },
   {
-   "tag": "#64 🇺🇸 US | GTHost AS63023 | ↓21.3 ↑10.8Mbps | 172.111.36.253 | DC·Clean",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.111.36.253",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#65 🇺🇸 US | GTHost AS63023 | ↓21.2 ↑10.3Mbps | 216.106.182.225 | RES·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "216.106.182.225",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#66 🇨🇦 CA | OVH AS16276 | ↓21.0 ↑18.9Mbps | 51.222.141.125 | DC·Flag",
+   "tag": "#46 🇺🇸 US | Cogent Communications AS63023 | ↓22.3 ↑12.4Mbps | 38.22.17.214 | RES·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "51.222.141.125",
-      "port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#67 🇺🇸 US | GTHost AS63023 | ↓21.0 ↑?Mbps | 193.151.160.131 | DC·Clean",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "193.151.160.9",
+      "address": "38.22.17.214",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1587,168 +1058,7 @@
    }
   },
   {
-   "tag": "#68 🇺🇸 US | GTHost AS63023 | ↓20.9 ↑10.4Mbps | 67.220.74.188 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "67.220.74.188",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#69 🇺🇸 US | GTHost AS63023 | ↓20.8 ↑13.3Mbps | 167.88.63.99 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "167.88.63.99",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#70 🇺🇸 US | Clouvider AS62240 | ↓20.7 ↑17.0Mbps | 162.120.69.88 | RES·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.163",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "ios",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#71 🇺🇸 US | Datacamp AS212238 | ↓20.7 ↑24.9Mbps | 37.19.198.160 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "37.19.198.160",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#72 🇺🇸 US | GTHost AS63023 | ↓20.7 ↑12.0Mbps | 38.121.43.231 | RES·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.121.43.231",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#73 🇺🇸 US | Cogent Communications AS63023 | ↓20.6 ↑12.8Mbps | 38.22.17.139 | RES·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "38.22.17.139",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#74 🇺🇸 US | GTHost AS63023 | ↓20.6 ↑9.5Mbps | 167.88.63.47 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "167.88.63.47",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#75 🇺🇸 US | GTHost AS63023 | ↓20.6 ↑10.4Mbps | 167.88.63.37 | DC·Flag",
+   "tag": "#47 🇺🇸 US | GTHost AS63023 | ↓22.0 ↑10.3Mbps | 167.88.63.37 | DC·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
@@ -1778,15 +1088,45 @@
    }
   },
   {
-   "tag": "#76 🇺🇸 US | Psychz Networks AS40676 | ↓20.5 ↑12.9Mbps | 108.181.133.97 | DC·Flag",
+   "tag": "#48 🇺🇸 US | GTHost AS63023 | ↓21.9 ↑8.8Mbps | 38.91.100.69 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.91.100.69",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#49 🇺🇸 US | Cogent Communications AS63023 | ↓21.9 ↑12.2Mbps | 38.22.17.139 | RES·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "108.181.133.138",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H12pAAJYL"
+      "address": "38.22.17.139",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
@@ -1795,7 +1135,508 @@
    }
   },
   {
-   "tag": "#77 🇺🇸 US | Clouvider AS62240 | ↓20.5 ↑11.4Mbps | 185.195.57.173 | DC·Flag",
+   "tag": "#50 🇺🇸 US | DigitalOcean AS14061 | ↓21.9 ↑0.6Mbps | 137.184.89.151 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "137.184.89.151",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#51 🇺🇸 US | Cogent Communications AS63023 | ↓21.9 ↑10.3Mbps | 38.22.17.64 | RES·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.22.17.64",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#52 🇺🇸 US | GTHost AS63023 | ↓21.8 ↑12.0Mbps | 167.88.63.99 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "167.88.63.99",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#53 🇺🇸 US | GTHost AS63023 | ↓21.7 ↑11.6Mbps | 142.202.48.87 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "142.202.48.87",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#54 🇺🇸 US | GTHost AS63023 | ↓21.6 ↑11.1Mbps | 172.111.36.137 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.137",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#55 🇺🇸 US | GTHost AS63023 | ↓21.6 ↑12.2Mbps | 167.88.63.47 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "167.88.63.47",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#56 🇺🇸 US | GTHost AS63023 | ↓21.4 ↑9.7Mbps | 172.111.36.126 | DC·Clean",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.126",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#57 🇺🇸 US | OVH AS16276 | ↓21.4 ↑14.4Mbps | 15.204.246.108 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "15.204.246.108",
+      "port": 8881,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#58 🇺🇸 US | GTHost AS63023 | ↓21.3 ↑11.8Mbps | 172.111.36.244 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.244",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#59 🇺🇸 US | GTHost AS63023 | ↓21.2 ↑1.4Mbps | 172.111.36.147 | DC·Clean",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.147",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#60 🇺🇸 US | GTHost AS63023 | ↓21.2 ↑11.3Mbps | 172.111.36.123 | DC·Clean",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.123",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#61 🇺🇸 US | GTHost AS63023 | ↓21.2 ↑12.3Mbps | 167.88.63.39 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "167.88.63.39",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#62 🇺🇸 US | GTHost AS63023 | ↓21.1 ↑9.3Mbps | 38.91.100.16 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.91.100.16",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#63 🇺🇸 US | GTHost AS63023 | ↓21.0 ↑10.5Mbps | 172.111.36.253 | DC·Clean",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.36.253",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#64 🇺🇸 US | Cogent Communications AS63023 | ↓20.9 ↑11.3Mbps | 38.22.17.89 | RES·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.22.17.89",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#65 🇺🇸 US | GTHost AS63023 | ↓20.8 ↑10.1Mbps | 38.91.107.19 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.91.107.19",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#66 🇺🇸 US | GTHost AS63023 | ↓20.8 ↑13.5Mbps | 67.220.95.49 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "67.220.95.49",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#67 🇺🇸 US | GTHost AS63023 | ↓20.7 ↑3.3Mbps | 172.111.38.246 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.111.38.246",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#68 🇺🇸 US | Clouvider AS62240 | ↓20.7 ↑12.8Mbps | 185.195.57.173 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -1828,42 +1669,96 @@
    }
   },
   {
-   "tag": "#78 🇺🇸 US | GTHost AS63023 | ↓20.5 ↑10.8Mbps | 38.91.107.188 | DC·Flag",
-   "protocol": "vmess",
+   "tag": "#69 🇺🇸 US | Datacamp AS212238 | ↓20.6 ↑12.5Mbps | 149.40.57.138 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "149.40.57.138",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#70 🇺🇸 US | Clouvider AS62240 | ↓20.6 ↑8.9Mbps | 185.195.57.177 | DC·Flag",
+   "protocol": "vless",
    "settings": {
     "vnext": [
+     {
+      "address": "169.40.42.231",
+      "port": 443,
+      "users": [
+       {
+        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "yahoo.com",
+     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+     "shortId": "c39cc7310a",
+     "fingerprint": "ios",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#71 🇺🇸 US | Datacamp AS212238 | ↓20.5 ↑13.4Mbps | 149.40.57.133 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "149.40.57.133",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#72 🇺🇸 US | GTHost AS63023 | ↓20.5 ↑10.5Mbps | 38.91.107.188 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
      {
       "address": "38.91.107.188",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
    "mux": {
     "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
    }
   },
   {
-   "tag": "#79 🇺🇸 US | GTHost AS63023 | ↓20.5 ↑8.1Mbps | 162.251.62.31 | DC·Flag",
+   "tag": "#73 🇺🇸 US | Cogent Communications AS63023 | ↓20.4 ↑11.3Mbps | 38.22.17.251 | RES·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "162.251.62.31",
+      "address": "38.22.17.251",
       "port": 1270,
       "users": [
        {
@@ -1888,37 +1783,7 @@
    }
   },
   {
-   "tag": "#80 🇺🇸 US | GTHost AS63023 | ↓20.3 ↑10.8Mbps | 67.220.74.250 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "67.220.74.250",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#81 🇺🇸 US | OVH AS16276 | ↓20.2 ↑27.6Mbps | 15.204.246.107 | DC·Flag",
+   "tag": "#74 🇺🇸 US | OVH AS16276 | ↓20.3 ↑17.2Mbps | 15.204.246.107 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -1935,106 +1800,256 @@
    }
   },
   {
-   "tag": "#82 🇺🇸 US | Cogent Communications AS63023 | ↓20.2 ↑10.4Mbps | 38.22.17.64 | RES·Flag",
-   "protocol": "vmess",
+   "tag": "#75 🇺🇸 US | GTHost AS63023 | ↓20.2 ↑10.9Mbps | 193.151.160.131 | DC·Clean",
+   "protocol": "shadowsocks",
    "settings": {
-    "vnext": [
+    "servers": [
      {
-      "address": "38.22.17.64",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
+      "address": "193.151.160.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
    "mux": {
     "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
    }
   },
   {
-   "tag": "#83 🇺🇸 US | GTHost AS63023 | ↓20.2 ↑0.4Mbps | 38.91.106.182 | DC·Flag",
-   "protocol": "vmess",
+   "tag": "#76 🇺🇸 US | OVH AS16276 | ↓20.0 ↑12.4Mbps | 15.204.246.132 | DC·Flag",
+   "protocol": "shadowsocks",
    "settings": {
-    "vnext": [
+    "servers": [
      {
-      "address": "38.91.106.182",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
+      "address": "15.204.246.132",
+      "port": 7307,
+      "method": "aes-256-gcm",
+      "password": "FoOiGlkAA9yPEGP"
      }
     ]
    },
    "mux": {
     "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
    }
   },
   {
-   "tag": "#84 🇺🇸 US | GTHost AS63023 | ↓20.2 ↑10.7Mbps | 162.251.62.42 | DC·Flag",
-   "protocol": "vmess",
+   "tag": "#77 🇺🇸 US | GTHost AS63023 | ↓20.0 ↑9.0Mbps | 38.91.100.39 | DC·Flag",
+   "protocol": "shadowsocks",
    "settings": {
-    "vnext": [
+    "servers": [
      {
-      "address": "162.251.62.42",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
+      "address": "38.91.100.39",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
    "mux": {
     "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
    }
   },
   {
-   "tag": "#85 🇺🇸 US | Green Floid AS8254 | ↓20.1 ↑12.0Mbps | 5.34.178.120 | DC·Flag",
+   "tag": "#78 🇺🇸 US | GTHost AS63023 | ↓19.9 ↑10.4Mbps | 169.197.140.247 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "169.197.140.247",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#79 🇺🇸 US | GTHost AS63023 | ↓19.9 ↑3.6Mbps | 38.99.82.140 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.99.82.34",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "TyWIy6paiFUX"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#80 🇺🇸 US | OVH AS16276 | ↓19.6 ↑17.7Mbps | 15.204.246.111 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "15.204.246.111",
+      "port": 5498,
+      "method": "aes-256-gcm",
+      "password": "lGqs95QkFHo2NV"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#81 🇺🇸 US | Newserverlife AS49791 | ↓19.5 ↑?Mbps | 38.107.232.36 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "5.34.178.120",
+      "address": "38.107.232.36",
+      "port": 80,
+      "users": [
+       {
+        "id": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "ws",
+    "security": "none",
+    "wsSettings": {
+     "path": "/vless/"
+    }
+   }
+  },
+  {
+   "tag": "#82 🇺🇸 US | Amazon.com AS16509 | ↓19.3 ↑11.1Mbps | 18.144.176.31 | DC·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "18.144.176.31",
       "port": 443,
       "users": [
        {
-        "id": "23b848b7-93e5-4d96-b36d-ed704912e5b7",
+        "id": "8251213a-d8d8-4386-990e-eb278943292d",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.amd.com",
+     "publicKey": "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o",
+     "shortId": "99d2b87fbd",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#83 🇺🇸 US | GTHost AS63023 | ↓19.2 ↑10.2Mbps | 23.150.152.38 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "23.150.152.38",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#84 🇺🇸 US | OVH AS16276 | ↓18.9 ↑8.4Mbps | 15.204.247.244 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "15.204.247.244",
+      "port": 443,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#85 🇺🇸 US | GTHost AS63023 | ↓18.9 ↑12.8Mbps | 67.220.95.3 | ?",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "67.220.95.3",
+      "port": 18000,
+      "users": [
+       {
+        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "aes-128-gcm",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "none"
+   }
+  },
+  {
+   "tag": "#86 🇺🇸 US | GTHost AS63023 | ↓18.9 ↑10.5Mbps | 38.91.107.57 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.91.107.57",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#87 🇺🇸 US | Enzu AS18978 | ↓18.8 ↑11.6Mbps | 38.145.220.193 | RES·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.145.220.193",
+      "port": 443,
+      "users": [
+       {
+        "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
        }
@@ -2050,50 +2065,20 @@
     "security": "reality",
     "realitySettings": {
      "serverName": "www.cloudflare.com",
-     "publicKey": "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw",
-     "shortId": "e16bbf1a5bee2321",
+     "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+     "shortId": "446efed1ff571486",
      "fingerprint": "chrome",
      "spiderX": ""
     }
    }
   },
   {
-   "tag": "#86 🇺🇸 US | GTHost AS63023 | ↓20.1 ↑6.5Mbps | 172.111.36.137 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.111.36.137",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#87 🇺🇸 US | GTHost AS63023 | ↓19.9 ↑6.5Mbps | 38.121.43.225 | RES·Flag",
+   "tag": "#88 🇺🇸 US | GTHost AS63023 | ↓18.7 ↑10.0Mbps | 162.251.62.31 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "38.121.43.225",
+      "address": "162.251.62.31",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2105,37 +2090,7 @@
    }
   },
   {
-   "tag": "#88 🇺🇸 US | GTHost AS63023 | ↓19.9 ↑10.8Mbps | 67.220.74.197 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "67.220.74.197",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#89 🇺🇸 US | StormyCloud AS400226 | ↓19.6 ↑9.8Mbps | 204.197.171.151 | DC·Flag",
+   "tag": "#89 🇺🇸 US | StormyCloud AS400226 | ↓18.6 ↑8.1Mbps | 204.197.171.151 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -2173,239 +2128,7 @@
    }
   },
   {
-   "tag": "#90 🇨🇦 CA | OVH AS16276 | ↓19.2 ↑11.9Mbps | 51.222.12.127 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "51.222.12.127",
-      "port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#91 🇺🇸 US | GTHost AS63023 | ↓18.9 ↑10.8Mbps | 162.251.62.44 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "162.251.62.44",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#92 🇺🇸 US | GTHost AS63023 | ↓18.9 ↑0.8Mbps | 67.220.73.178 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "67.220.73.178",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#93 🇺🇸 US | OVH AS16276 | ↓18.8 ↑6.7Mbps | 15.204.247.244 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "15.204.247.244",
-      "port": 443,
-      "method": "aes-256-gcm",
-      "password": "pKEW8JPByTVTLtM"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#94 🇺🇸 US | GTHost AS63023 | ↓18.5 ↑16.3Mbps | 172.111.38.246 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.111.38.246",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#95 🇺🇸 US | Dedicated.com AS63018 | ↓18.3 ↑11.3Mbps | 216.105.168.18 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "216.105.168.18",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bQZl7HDxSabr1FurTYQHFU"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#96 🇺🇸 US | Ryamer AS400587 | ↓18.2 ↑26.5Mbps | 121.127.34.173 | RES·Clean",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "121.127.34.173",
-      "port": 8443,
-      "users": [
-       {
-        "id": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "xhttp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "www.npr.org",
-     "publicKey": "gigs7o2PgWAfVJ71s9PzfajxE9a2T91vjtaAcx3-800",
-     "shortId": "73569317",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    },
-    "xhttpSettings": {
-     "path": "/api/v6/media/f840a19a/",
-     "mode": "auto",
-     "host": "www.npr.org"
-    }
-   }
-  },
-  {
-   "tag": "#97 🇺🇸 US | GTHost AS63023 | ↓17.8 ↑9.8Mbps | 23.150.152.38 | RES·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "23.150.152.38",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#98 🇺🇸 US | Multacom AS35916 | ↓17.8 ↑8.2Mbps | 148.135.86.162 | RES·Clean",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "148.135.86.162",
-      "port": 10000,
-      "users": [
-       {
-        "id": "327b1113-049e-4256-8d72-8815643dbb65",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "addons.mozilla.org",
-     "publicKey": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
-     "shortId": "a1b2c3d4",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#99 🇨🇦 CA | Datacamp AS212238 | ↓17.6 ↑10.4Mbps | 149.22.95.183 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "149.22.95.183",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#100 🇺🇸 US | New Jersey AS63023 | ↓17.4 ↑21.1Mbps | 193.151.163.139 | DC·Flag",
+   "tag": "#90 🇺🇸 US | New Jersey AS63023 | ↓18.5 ↑6.3Mbps | 193.151.163.139 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
@@ -2422,15 +2145,75 @@
    }
   },
   {
-   "tag": "#101 🇺🇸 US | DigitalOcean AS14061 | ↓17.1 ↑9.6Mbps | 137.184.89.151 | DC·Flag",
+   "tag": "#91 🇺🇸 US | GTHost AS63023 | ↓18.4 ↑3.3Mbps | 216.106.182.225 | RES·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "216.106.182.225",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#92 🇺🇸 US | GTHost AS63023 | ↓18.4 ↑2.6Mbps | 162.251.62.35 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "162.251.62.35",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#93 🇨🇦 CA | OVH AS16276 | ↓18.4 ↑5.8Mbps | 51.222.155.113 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "137.184.89.151",
-      "port": 19999,
+      "address": "51.222.155.113",
+      "port": 5601,
       "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "password": "Y6R9pAtvxxzmGC"
      }
     ]
    },
@@ -2439,7 +2222,110 @@
    }
   },
   {
-   "tag": "#102 🇺🇸 US | GTHost AS63023 | ↓17.0 ↑8.5Mbps | 23.150.152.65 | RES·Flag",
+   "tag": "#94 🇺🇸 US | Dedicated.com AS63018 | ↓18.2 ↑10.8Mbps | 216.105.168.18 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "216.105.168.18",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bQZl7HDxSabr1FurTYQHFU"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#95 🇺🇸 US | GTHost AS63023 | ↓18.2 ↑11.1Mbps | 38.110.1.246 | ?",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.110.1.246",
+      "port": 18000,
+      "users": [
+       {
+        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "none"
+   }
+  },
+  {
+   "tag": "#96 🇺🇸 US | GTHost AS63023 | ↓18.1 ↑9.5Mbps | 38.91.107.57 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "38.91.107.57",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#97 🇺🇸 US | GTHost AS63023 | ↓18.1 ↑4.0Mbps | 162.251.62.42 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "162.251.62.42",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#99 🇺🇸 US | GTHost AS63023 | ↓18.0 ↑9.1Mbps | 23.150.152.65 | RES·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
@@ -2469,156 +2355,12 @@
    }
   },
   {
-   "tag": "#103 🇺🇸 US | GTHost AS63023 | ↓16.9 ↑69.8Mbps | 38.128.66.212 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.128.66.212",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
-   }
-  },
-  {
-   "tag": "#104 🇺🇸 US | Akamai Technologies AS63949 | ↓16.5 ↑8.6Mbps | 172.239.67.142 | DC·Clean",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.239.67.142",
-      "port": 443,
-      "users": [
-       {
-        "id": "b0d814b5-7232-4fe9-9ce9-e552c9abbae8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "itunes.apple.com",
-     "publicKey": "Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs",
-     "shortId": "ba356a45",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    },
-    "wsSettings": {
-     "path": "/ws",
-     "headers": {
-      "Host": "itunes.apple.com"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#105 🇺🇸 US | Akamai Technologies AS63949 | ↓16.2 ↑8.5Mbps | 172.236.241.130 | DC·Clean",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.236.241.130",
-      "port": 443,
-      "users": [
-       {
-        "id": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "itunes.apple.com",
-     "publicKey": "ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs",
-     "shortId": "51ecfe9e",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    },
-    "wsSettings": {
-     "path": "/ws",
-     "headers": {
-      "Host": "itunes.apple.com"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#106 🇺🇸 US | Akamai Technologies AS63949 | ↓16.2 ↑8.5Mbps | 172.235.49.52 | DC·Clean",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.235.49.52",
-      "port": 443,
-      "users": [
-       {
-        "id": "ff5fc681-8548-4621-87d1-6b123db48f64",
-        "encryption": "none"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "itunes.apple.com",
-     "publicKey": "Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE",
-     "shortId": "270d474c",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    },
-    "wsSettings": {
-     "path": "/ws",
-     "headers": {
-      "Host": "itunes.apple.com"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#107 🇺🇸 US | GTHost AS63023 | ↓16.1 ↑9.1Mbps | 169.197.142.68 | DC·Flag",
+   "tag": "#100 🇺🇸 US | GTHost AS63023 | ↓17.8 ↑12.1Mbps | 38.121.43.18 | RES·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "169.197.142.68",
+      "address": "38.121.43.18",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2630,12 +2372,29 @@
    }
   },
   {
-   "tag": "#108 🇺🇸 US | GTHost AS63023 | ↓16.0 ↑77.0Mbps | 162.251.61.46 | DC·Flag",
+   "tag": "#101 🇺🇸 US | GTHost AS63023 | ↓17.8 ↑12.1Mbps | 38.121.43.225 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.121.43.225",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#102 🇺🇸 US | GTHost AS63023 | ↓17.7 ↑10.5Mbps | 67.220.74.188 | DC·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "162.251.61.46",
+      "address": "67.220.74.188",
       "port": 1270,
       "users": [
        {
@@ -2660,100 +2419,15 @@
    }
   },
   {
-   "tag": "#109 🇺🇸 US | GTHost AS63023 | ↓16.0 ↑5.3Mbps | 38.91.107.49 | ?",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.91.107.49",
-      "port": 18000,
-      "users": [
-       {
-        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "none"
-   }
-  },
-  {
-   "tag": "#110 🇺🇸 US → 🇦🇺 AU | The Constant AS20473 | ↓15.9 ↑1.0Mbps | 45.76.115.243 | DC·Clean",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "67.220.95.3",
-      "port": 18000,
-      "users": [
-       {
-        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-        "security": "aes-128-gcm",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "none"
-   }
-  },
-  {
-   "tag": "#111 🇺🇸 US | Clouvider AS62240 | ↓15.9 ↑18.3Mbps | 45.144.112.54 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "169.40.42.202",
-      "port": 443,
-      "users": [
-       {
-        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "yahoo.com",
-     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "shortId": "c39cc7310a",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#113 🇺🇸 US | GSL Networks AS137409 | ↓15.7 ↑9.3Mbps | 173.244.56.9 | DC·Flag",
+   "tag": "#103 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓17.7 ↑17.7Mbps | 134.195.198.212 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "173.244.56.9",
+      "address": "134.195.198.163",
       "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC"
      }
     ]
    },
@@ -2762,12 +2436,12 @@
    }
   },
   {
-   "tag": "#114 🇺🇸 US | GTHost AS63023 | ↓15.7 ↑8.9Mbps | 169.197.142.68 | DC·Flag",
+   "tag": "#104 🇺🇸 US | GTHost AS63023 | ↓17.7 ↑9.7Mbps | 38.91.107.84 | DC·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "169.197.142.68",
+      "address": "38.91.107.84",
       "port": 1270,
       "users": [
        {
@@ -2792,15 +2466,15 @@
    }
   },
   {
-   "tag": "#115 🇺🇸 US | GSL Networks AS137409 | ↓15.7 ↑9.2Mbps | 173.244.56.6 | DC·Flag",
+   "tag": "#105 🇺🇸 US | GTHost AS63023 | ↓17.6 ↑10.8Mbps | 95.215.201.143 | DC·Clean",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "173.244.56.6",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "address": "95.215.201.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
@@ -2809,16 +2483,80 @@
    }
   },
   {
-   "tag": "#116 🇺🇸 US | GTT Americ AS48529 | ↓15.5 ↑10.4Mbps | 69.17.3.150 | RES·Flag",
+   "tag": "#106 🇺🇸 US | GTHost AS63023 | ↓17.6 ↑10.8Mbps | 67.220.74.197 | DC·Flag",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "67.220.74.197",
+      "port": 1270,
+      "users": [
+       {
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "xmfhlpy.com",
+     "insecure": true
+    }
+   }
+  },
+  {
+   "tag": "#107 🇺🇸 US | GTHost AS63023 | ↓17.5 ↑9.2Mbps | 38.143.66.146 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.143.66.146",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#108 🇺🇸 US | Cogent Communications AS63023 | ↓17.3 ↑12.3Mbps | 38.22.17.129 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.22.17.129",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#109 🇺🇸 US | Akamai Technologies AS63949 | ↓17.1 ↑8.6Mbps | 172.235.53.103 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "69.17.3.150",
-      "port": 2001,
+      "address": "172.235.53.103",
+      "port": 443,
       "users": [
        {
-        "id": "140d6fc9-2c6d-41bd-a487-182b52c0184f",
+        "id": "38ae2bc6-577c-4e0a-b49c-81c44a0b4383",
         "encryption": "none"
        }
       ]
@@ -2829,32 +2567,35 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "grpc",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "google.com",
-     "insecure": true,
-     "fingerprint": "chrome"
+    "network": "ws",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "itunes.apple.com",
+     "publicKey": "YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8",
+     "shortId": "60e39a7e",
+     "fingerprint": "chrome",
+     "spiderX": ""
     },
-    "grpcSettings": {
-     "serviceName": "UCLOUD",
-     "multiMode": false
+    "wsSettings": {
+     "path": "/ws",
+     "headers": {
+      "Host": "itunes.apple.com"
+     }
     }
    }
   },
   {
-   "tag": "#117 🇺🇸 US | OVH AS16276 | ↓15.5 ↑8.6Mbps | 15.204.97.195 | DC·Flag",
+   "tag": "#110 🇺🇸 US | IONOS SE AS8560 | ↓17.1 ↑16.6Mbps | 69.48.201.136 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "15.204.97.195",
-      "port": 23576,
+      "address": "69.48.201.136",
+      "port": 30016,
       "users": [
        {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
+        "id": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
+        "encryption": "none"
        }
       ]
      }
@@ -2864,19 +2605,18 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
+    "network": "ws",
+    "security": "none",
+    "wsSettings": {
+     "path": "/usserver",
+     "headers": {
+      "Host": "uspanel.unixzone.us"
+     }
     }
    }
   },
   {
-   "tag": "#118 🇺🇸 US | Akamai Technologies AS63949 | ↓15.4 ↑8.4Mbps | 172.236.233.130 | DC·Clean",
+   "tag": "#111 🇺🇸 US | Akamai Technologies AS63949 | ↓17.0 ↑6.2Mbps | 172.236.233.130 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -2914,33 +2654,16 @@
    }
   },
   {
-   "tag": "#119 🇺🇸 US | Psychz Networks AS40676 | ↓15.4 ↑9.9Mbps | 108.181.0.177 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "108.181.9.202",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "G5p6ww4o67HB"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#120 🇺🇸 US | Enzu AS18978 | ↓15.4 ↑9.2Mbps | 38.145.220.193 | RES·Clean",
+   "tag": "#112 🇺🇸 US | Clouvider AS62240 | ↓16.9 ↑9.1Mbps | 185.195.57.168 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "38.145.220.193",
+      "address": "169.40.42.90",
       "port": 443,
       "users": [
        {
-        "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
        }
@@ -2955,191 +2678,27 @@
     "network": "tcp",
     "security": "reality",
     "realitySettings": {
-     "serverName": "www.cloudflare.com",
-     "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-     "shortId": "446efed1ff571486",
-     "fingerprint": "chrome",
+     "serverName": "yahoo.com",
+     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+     "shortId": "c39cc7310a",
+     "fingerprint": "ios",
      "spiderX": ""
     }
    }
   },
   {
-   "tag": "#121 🇺🇸 US | OVH AS16276 | ↓15.3 ↑8.6Mbps | 15.204.97.214 | DC·Flag",
-   "protocol": "vless",
+   "tag": "#113 🇺🇸 US | GTHost AS63023 | ↓16.9 ↑9.1Mbps | 38.91.106.182 | DC·Flag",
+   "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "15.204.97.214",
-      "port": 23576,
+      "address": "38.91.106.182",
+      "port": 1270,
       "users": [
        {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#122 🇺🇸 US | OVH AS16276 | ↓15.2 ↑8.7Mbps | 15.204.97.219 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "15.204.97.219",
-      "port": 23576,
-      "users": [
-       {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#123 🇺🇸 US | OVH AS16276 | ↓15.2 ↑8.6Mbps | 15.204.97.209 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "15.204.97.209",
-      "port": 23576,
-      "users": [
-       {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#124 🇺🇸 US | OVH AS16276 | ↓15.2 ↑8.7Mbps | 15.204.97.216 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "15.204.97.216",
-      "port": 23576,
-      "users": [
-       {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#125 🇺🇸 US | FranTech Solutions AS53667 | ↓15.1 ↑8.3Mbps | 45.61.186.3 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "45.61.186.3",
-      "port": 443,
-      "users": [
-       {
-        "id": "140d6fc9-2c6d-41bd-a487-182b52c0184f",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "caissuers.microsoft.com",
-     "publicKey": "rA1BaV8FUcTMs25jXCZkUV3DG0-NQEFmvVHdPlUXAHI",
-     "shortId": "d898752d58acbfe0",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
-   }
-  },
-  {
-   "tag": "#126 🇺🇸 US | GTHost AS63023 | ↓15.1 ↑8.6Mbps | 216.106.185.141 | DC·Flag",
-   "protocol": "vless",
-   "settings": {
-    "vnext": [
-     {
-      "address": "216.106.185.158",
-      "port": 443,
-      "users": [
-       {
-        "id": "03fcc618-b93d-6796-6aed-8a38c975d581",
-        "encryption": "none"
+        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alterId": 0
        }
       ]
      }
@@ -3152,24 +2711,24 @@
     "network": "tcp",
     "security": "tls",
     "tlsSettings": {
-     "serverName": "kuruish.org",
+     "serverName": "xmfhlpy.com",
      "insecure": true
     }
    }
   },
   {
-   "tag": "#127 🇺🇸 US | OVH AS16276 | ↓15.0 ↑8.7Mbps | 15.204.97.197 | DC·Flag",
-   "protocol": "vless",
+   "tag": "#114 🇺🇸 US | Datacamp AS60068 | ↓16.8 ↑9.6Mbps | 84.17.41.2 | ?",
+   "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "15.204.97.197",
-      "port": 23576,
+      "address": "84.17.41.2",
+      "port": 18000,
       "users": [
        {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
+        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alterId": 0
        }
       ]
      }
@@ -3180,27 +2739,37 @@
    },
    "streamSettings": {
     "network": "tcp",
-    "security": "reality",
-    "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
-     "spiderX": ""
-    }
+    "security": "none"
    }
   },
   {
-   "tag": "#128 🇺🇸 US | Akamai Technologies AS63949 | ↓15.0 ↑8.6Mbps | 172.233.142.149 | DC·Clean",
+   "tag": "#115 🇨🇦 CA | Datacamp AS212238 | ↓16.7 ↑9.4Mbps | 149.22.95.183 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "149.22.95.183",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#116 🇺🇸 US | Akamai Technologies AS63949 | ↓16.6 ↑8.4Mbps | 172.235.49.52 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "172.233.142.149",
+      "address": "172.235.49.52",
       "port": 443,
       "users": [
        {
-        "id": "61e3954d-0d66-4b69-b6cd-9b4fc2352303",
+        "id": "ff5fc681-8548-4621-87d1-6b123db48f64",
         "encryption": "none"
        }
       ]
@@ -3215,8 +2784,8 @@
     "security": "reality",
     "realitySettings": {
      "serverName": "itunes.apple.com",
-     "publicKey": "f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY",
-     "shortId": "4206512a",
+     "publicKey": "Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE",
+     "shortId": "270d474c",
      "fingerprint": "chrome",
      "spiderX": ""
     },
@@ -3229,18 +2798,34 @@
    }
   },
   {
-   "tag": "#129 🇺🇸 US | OVH AS16276 | ↓15.0 ↑8.7Mbps | 15.204.97.206 | DC·Flag",
+   "tag": "#117 🇺🇸 US | GSL Networks AS137409 | ↓16.5 ↑6.6Mbps | 173.244.56.6 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "173.244.56.6",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#118 🇺🇸 US | Akamai Technologies AS63949 | ↓16.4 ↑8.6Mbps | 172.239.67.142 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "15.204.97.206",
-      "port": 23576,
+      "address": "172.239.67.142",
+      "port": 443,
       "users": [
        {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "encryption": "none",
-        "flow": "xtls-rprx-vision"
+        "id": "b0d814b5-7232-4fe9-9ce9-e552c9abbae8",
+        "encryption": "none"
        }
       ]
      }
@@ -3250,36 +2835,25 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "tcp",
+    "network": "ws",
     "security": "reality",
     "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
+     "serverName": "itunes.apple.com",
+     "publicKey": "Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs",
+     "shortId": "ba356a45",
      "fingerprint": "chrome",
      "spiderX": ""
+    },
+    "wsSettings": {
+     "path": "/ws",
+     "headers": {
+      "Host": "itunes.apple.com"
+     }
     }
    }
   },
   {
-   "tag": "#130 🇨🇦 CA | OVH AS16276 | ↓14.9 ↑15.3Mbps | 51.222.136.236 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "51.222.136.236",
-      "port": 8882,
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#131 🇺🇸 US | Akamai Technologies AS63949 | ↓14.8 ↑8.8Mbps | 172.236.227.60 | DC·Clean",
+   "tag": "#119 🇺🇸 US | Akamai Technologies AS63949 | ↓16.3 ↑8.9Mbps | 172.236.227.60 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -3317,16 +2891,33 @@
    }
   },
   {
-   "tag": "#132 🇺🇸 US | OVH AS16276 | ↓14.8 ↑8.2Mbps | 15.204.97.206 | DC·Flag",
+   "tag": "#120 🇺🇸 US | GTHost AS63023 | ↓16.3 ↑9.6Mbps | 169.197.142.68 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "169.197.142.68",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#121 🇺🇸 US | Clouvider AS62240 | ↓16.2 ↑10.3Mbps | 162.120.69.88 | RES·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "ww13.levikogjgfdd.ir",
-      "port": 23576,
+      "address": "169.40.42.163",
+      "port": 443,
       "users": [
        {
-        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
         "encryption": "none",
         "flow": "xtls-rprx-vision"
        }
@@ -3341,27 +2932,27 @@
     "network": "tcp",
     "security": "reality",
     "realitySettings": {
-     "serverName": "fuck.rkn",
-     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-     "shortId": "01",
-     "fingerprint": "chrome",
+     "serverName": "yahoo.com",
+     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+     "shortId": "c39cc7310a",
+     "fingerprint": "ios",
      "spiderX": ""
     }
    }
   },
   {
-   "tag": "#133 🇺🇸 US | Oracle AS31898 | ↓14.7 ↑4.7Mbps | 129.146.77.248 | DC·Flag",
-   "protocol": "vmess",
+   "tag": "#122 🇺🇸 US | Clouvider AS62240 | ↓16.1 ↑12.7Mbps | 45.144.112.54 | DC·Flag",
+   "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "129.146.77.248",
-      "port": 39495,
+      "address": "169.40.42.202",
+      "port": 443,
       "users": [
        {
-        "id": "f836c736-87fc-4fde-aabc-00857ecdff3e",
-        "security": "auto",
-        "alterId": 0
+        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -3371,26 +2962,60 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "ws",
-    "security": "none",
-    "wsSettings": {
-     "path": "/cctv13.m3u8",
-     "headers": {
-      "Host": "129.146.77.248"
-     }
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "yahoo.com",
+     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+     "shortId": "c39cc7310a",
+     "fingerprint": "chrome",
+     "spiderX": ""
     }
    }
   },
   {
-   "tag": "#134 🇨🇦 CA | OVH AS16276 | ↓14.7 ↑19.5Mbps | 192.99.151.230 | DC·Flag",
+   "tag": "#123 🇺🇸 US | Green Floid AS8254 | ↓16.1 ↑9.1Mbps | 5.34.178.120 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "5.34.178.120",
+      "port": 443,
+      "users": [
+       {
+        "id": "23b848b7-93e5-4d96-b36d-ed704912e5b7",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.cloudflare.com",
+     "publicKey": "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw",
+     "shortId": "e16bbf1a5bee2321",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#124 🇺🇸 US | GSL Networks AS137409 | ↓16.0 ↑10.9Mbps | 173.244.56.9 | DC·Flag",
    "protocol": "shadowsocks",
    "settings": {
     "servers": [
      {
-      "address": "192.99.151.230",
-      "port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "address": "173.244.56.9",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
      }
     ]
    },
@@ -3399,16 +3024,100 @@
    }
   },
   {
-   "tag": "#135 🇺🇸 US | Akamai Technologies AS63949 | ↓14.7 ↑8.7Mbps | 172.233.139.212 | DC·Clean",
+   "tag": "#125 🇺🇸 US | Clouvider AS62240 | ↓15.9 ↑13.2Mbps | 185.195.57.174 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "172.233.139.212",
+      "address": "169.40.42.74",
       "port": 443,
       "users": [
        {
-        "id": "b21a60ef-9042-42c8-bb13-160528ea19c6",
+        "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "yahoo.com",
+     "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+     "shortId": "c39cc7310a",
+     "fingerprint": "ios",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#126 🇺🇸 US | GTT Americ AS48529 | ↓15.9 ↑12.0Mbps | 69.17.3.150 | RES·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "69.17.3.150",
+      "port": 2001,
+      "users": [
+       {
+        "id": "140d6fc9-2c6d-41bd-a487-182b52c0184f",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "grpc",
+    "security": "tls",
+    "tlsSettings": {
+     "serverName": "google.com",
+     "insecure": true,
+     "fingerprint": "chrome"
+    },
+    "grpcSettings": {
+     "serviceName": "UCLOUD",
+     "multiMode": false
+    }
+   }
+  },
+  {
+   "tag": "#127 🇺🇸 US | GTHost AS63023 | ↓15.9 ↑9.2Mbps | 185.215.132.144 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "185.215.132.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#128 🇺🇸 US | Akamai Technologies AS63949 | ↓15.7 ↑9.0Mbps | 172.233.142.149 | DC·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.233.142.149",
+      "port": 443,
+      "users": [
+       {
+        "id": "61e3954d-0d66-4b69-b6cd-9b4fc2352303",
         "encryption": "none"
        }
       ]
@@ -3423,8 +3132,8 @@
     "security": "reality",
     "realitySettings": {
      "serverName": "itunes.apple.com",
-     "publicKey": "bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg",
-     "shortId": "7a87386b",
+     "publicKey": "f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY",
+     "shortId": "4206512a",
      "fingerprint": "chrome",
      "spiderX": ""
     },
@@ -3437,7 +3146,78 @@
    }
   },
   {
-   "tag": "#136 🇺🇸 US | OVH AS16276 | ↓14.7 ↑8.7Mbps | 15.204.97.198 | DC·Flag",
+   "tag": "#129 🇺🇸 US | Multacom AS35916 | ↓15.7 ↑8.5Mbps | 148.135.86.162 | RES·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "148.135.86.162",
+      "port": 10000,
+      "users": [
+       {
+        "id": "327b1113-049e-4256-8d72-8815643dbb65",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "addons.mozilla.org",
+     "publicKey": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
+     "shortId": "a1b2c3d4",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#130 🇺🇸 US | Akamai Technologies AS63949 | ↓15.6 ↑9.4Mbps | 172.236.241.130 | DC·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "172.236.241.130",
+      "port": 443,
+      "users": [
+       {
+        "id": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
+        "encryption": "none"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "ws",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "itunes.apple.com",
+     "publicKey": "ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs",
+     "shortId": "51ecfe9e",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    },
+    "wsSettings": {
+     "path": "/ws",
+     "headers": {
+      "Host": "itunes.apple.com"
+     }
+    }
+   }
+  },
+  {
+   "tag": "#131 🇺🇸 US | OVH AS16276 | ↓15.3 ↑8.7Mbps | 15.204.97.198 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -3470,7 +3250,298 @@
    }
   },
   {
-   "tag": "#137 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓14.6 ↑5.5Mbps | 66.163.113.3 | DC·Clean",
+   "tag": "#132 🇺🇸 US | OVH AS16276 | ↓15.3 ↑8.6Mbps | 15.204.97.206 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "15.204.97.206",
+      "port": 23576,
+      "users": [
+       {
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#133 🇺🇸 US | OVH AS16276 | ↓15.2 ↑8.0Mbps | 15.204.97.209 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "15.204.97.209",
+      "port": 23576,
+      "users": [
+       {
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#134 🇺🇸 US | Psychz Networks AS40676 | ↓15.2 ↑11.9Mbps | 108.181.0.177 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "108.181.9.202",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "G5p6ww4o67HB"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#135 🇺🇸 US | OVH AS16276 | ↓15.0 ↑8.7Mbps | 15.204.97.219 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "15.204.97.219",
+      "port": 23576,
+      "users": [
+       {
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#136 🇺🇸 US | OVH AS16276 | ↓14.8 ↑14.0Mbps | 15.204.233.41 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "15.204.233.41",
+      "port": 8882,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#137 🇺🇸 US | GTHost AS63023 | ↓14.5 ↑11.5Mbps | 67.220.85.46 | ?",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "67.220.85.46",
+      "port": 18000,
+      "users": [
+       {
+        "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "none"
+   }
+  },
+  {
+   "tag": "#138 🇨🇦 CA | Leaseweb Canada AS32613 | ↓14.5 ↑15.7Mbps | 184.107.106.77 | DC·Clean",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "184.107.106.77",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#139 🇺🇸 US | Contabo AS40021 | ↓14.3 ↑9.7Mbps | 66.94.113.190 | DC·Clean",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "66.94.113.190",
+      "port": 443,
+      "users": [
+       {
+        "id": "31ce0fbd-130b-4188-82ac-5db19bc9debd",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.tesla.com",
+     "publicKey": "02Yg4to3gnD2VkzaE9qBZlhsMqzE_oL5tZETE-8yx1Q",
+     "shortId": "53050dd29221b30f",
+     "fingerprint": "firefox",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#140 🇺🇸 US | TELUS Communications AS35916 | ↓14.3 ↑6.9Mbps | 142.171.48.179 | DC·Clean",
+   "protocol": "vmess",
+   "settings": {
+    "vnext": [
+     {
+      "address": "142.171.48.179",
+      "port": 28167,
+      "users": [
+       {
+        "id": "c495c82b-dca0-42df-a91b-a53db34185b8",
+        "security": "auto",
+        "alterId": 0
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "ws",
+    "security": "none",
+    "wsSettings": {
+     "path": "/",
+     "headers": {
+      "Host": "gw.alicdn.com"
+     }
+    }
+   }
+  },
+  {
+   "tag": "#141 🇺🇸 US | GTHost AS63023 | ↓14.3 ↑12.2Mbps | 38.121.43.231 | RES·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "38.121.43.231",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   }
+  },
+  {
+   "tag": "#142 🇺🇸 US | OVH AS16276 | ↓14.2 ↑8.3Mbps | 15.204.97.197 | DC·Flag",
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "15.204.97.197",
+      "port": 23576,
+      "users": [
+       {
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
+    }
+   }
+  },
+  {
+   "tag": "#143 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓14.1 ↑0.7Mbps | 66.163.113.3 | DC·Clean",
    "protocol": "vless",
    "settings": {
     "vnext": [
@@ -3499,47 +3570,35 @@
    }
   },
   {
-   "tag": "#138 🇺🇸 US | GTHost AS63023 | ↓14.2 ↑2.7Mbps | 38.91.100.69 | DC·Flag",
-   "protocol": "vmess",
+   "tag": "#144 🇺🇸 US | GTHost AS63023 | ↓14.1 ↑10.3Mbps | 66.163.125.120 | RES·Flag",
+   "protocol": "shadowsocks",
    "settings": {
-    "vnext": [
+    "servers": [
      {
-      "address": "38.91.100.69",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
+      "address": "66.163.125.120",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
      }
     ]
    },
    "mux": {
     "enabled": false
-   },
-   "streamSettings": {
-    "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
-    }
    }
   },
   {
-   "tag": "#139 🇺🇸 US | Akamai Technologies AS63949 | ↓13.7 ↑8.6Mbps | 172.236.231.45 | DC·Clean",
+   "tag": "#145 🇺🇸 US | OVH AS16276 | ↓14.1 ↑8.3Mbps | 15.204.97.214 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "172.236.231.45",
-      "port": 443,
+      "address": "15.204.97.214",
+      "port": 23576,
       "users": [
        {
-        "id": "4c4f7955-3b05-4795-b3b7-6c83b7f82b0f",
-        "encryption": "none"
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -3549,36 +3608,30 @@
     "enabled": false
    },
    "streamSettings": {
-    "network": "ws",
+    "network": "tcp",
     "security": "reality",
     "realitySettings": {
-     "serverName": "itunes.apple.com",
-     "publicKey": "M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ",
-     "shortId": "8353867a",
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
      "fingerprint": "chrome",
      "spiderX": ""
-    },
-    "wsSettings": {
-     "path": "/ws",
-     "headers": {
-      "Host": "itunes.apple.com"
-     }
     }
    }
   },
   {
-   "tag": "#140 🇺🇸 US | Cogent Communications AS63023 | ↓13.5 ↑10.3Mbps | 38.22.17.251 | RES·Flag",
-   "protocol": "vmess",
+   "tag": "#146 🇺🇸 US | OVH AS16276 | ↓14.0 ↑7.9Mbps | 15.204.97.216 | DC·Flag",
+   "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "38.22.17.251",
-      "port": 1270,
+      "address": "15.204.97.216",
+      "port": 23576,
       "users": [
        {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -3589,166 +3642,29 @@
    },
    "streamSettings": {
     "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
     }
    }
   },
   {
-   "tag": "#141 🇺🇸 US | OVH AS16276 | ↓13.4 ↑21.7Mbps | 15.204.233.41 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "15.204.233.41",
-      "port": 8882,
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#142 🇨🇦 CA | OVH AS16276 | ↓13.3 ↑15.7Mbps | 51.79.85.185 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "51.79.85.185",
-      "port": 8118,
-      "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#143 🇨🇦 CA | OVH AS16276 | ↓13.1 ↑6.1Mbps | 51.222.200.165 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "51.222.200.165",
-      "port": 5000,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#144 🇨🇦 CA → 🇺🇸 US | HostPapa AS36352 | ↓12.6 ↑8.0Mbps | 107.175.54.116 | ?",
-   "protocol": "vmess",
+   "tag": "#147 🇺🇸 US | Route 95 AS204957 | ↓14.0 ↑7.4Mbps | 195.123.240.65 | DC·Flag",
+   "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "104.18.42.163",
+      "address": "195.123.240.65",
       "port": 443,
       "users": [
        {
-        "id": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "guanwang.awsno.com",
-     "insecure": true
-    },
-    "wsSettings": {
-     "path": "/hls/cctv5phd.m3u8",
-     "headers": {
-      "Host": "guanwang.awsno.com"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#145 🇺🇸 US | OVH AS16276 | ↓12.6 ↑15.0Mbps | 15.204.247.244 | DC·Flag",
-   "protocol": "shadowsocks",
-   "settings": {
-    "servers": [
-     {
-      "address": "15.204.247.244",
-      "port": 4444,
-      "method": "aes-256-gcm",
-      "password": "pKEW8JPByTVTLtM"
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   }
-  },
-  {
-   "tag": "#146 🇺🇸 US | HostPapa AS36352 | ↓12.6 ↑7.5Mbps | 107.175.54.116 | ?",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.67.137.158",
-      "port": 443,
-      "users": [
-       {
-        "id": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "nomino.11hi8itbaf.workers.dev",
-     "insecure": true
-    },
-    "wsSettings": {
-     "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
-     "headers": {
-      "Host": "nomino.11hi8itbaf.workers.dev"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#147 🇺🇸 US | Cogent Communications AS63023 | ↓12.4 ↑9.9Mbps | 38.22.17.197 | RES·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "38.22.17.197",
-      "port": 1270,
-      "users": [
-       {
-        "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "security": "auto",
-        "alterId": 0
+        "id": "ce18d0eb-5c71-41f9-96e5-1632e22456e4",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -3759,61 +3675,27 @@
    },
    "streamSettings": {
     "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "xmfhlpy.com",
-     "insecure": true
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "www.cloudflare.com",
+     "publicKey": "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE",
+     "shortId": "19296c9f1bf9c7b1",
+     "fingerprint": "chrome",
+     "spiderX": ""
     }
    }
   },
   {
-   "tag": "#148 🇺🇸 US | HostPapa AS36352 | ↓12.3 ↑7.7Mbps | 107.175.54.116 | ?",
+   "tag": "#148 🇺🇸 US | Oracle AS31898 | ↓13.9 ↑4.5Mbps | 129.146.77.248 | DC·Flag",
    "protocol": "vmess",
    "settings": {
     "vnext": [
      {
-      "address": "188.114.99.137",
-      "port": 443,
+      "address": "129.146.77.248",
+      "port": 39495,
       "users": [
        {
-        "id": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-        "security": "auto",
-        "alterId": 0
-       }
-      ]
-     }
-    ]
-   },
-   "mux": {
-    "enabled": false
-   },
-   "streamSettings": {
-    "network": "ws",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "guanwang.awsno.com",
-     "insecure": true,
-     "fingerprint": "chrome"
-    },
-    "wsSettings": {
-     "path": "/hls/cctv5phd.m3u8",
-     "headers": {
-      "Host": "guanwang.awsno.com"
-     }
-    }
-   }
-  },
-  {
-   "tag": "#149 🇺🇸 US | Oracle AS31898 | ↓12.2 ↑?Mbps | 64.181.219.110 | DC·Flag",
-   "protocol": "vmess",
-   "settings": {
-    "vnext": [
-     {
-      "address": "172.67.187.145",
-      "port": 80,
-      "users": [
-       {
-        "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+        "id": "f836c736-87fc-4fde-aabc-00857ecdff3e",
         "security": "auto",
         "alterId": 0
        }
@@ -3828,25 +3710,26 @@
     "network": "ws",
     "security": "none",
     "wsSettings": {
-     "path": "/ws",
+     "path": "/cctv13.m3u8",
      "headers": {
-      "Host": "vmess.lbw666.dpdns.org"
+      "Host": "129.146.77.248"
      }
     }
    }
   },
   {
-   "tag": "#150 🇨🇦 CA | GLOBALTELEHOST AS62563 | ↓12.1 ↑17.3Mbps | 66.163.113.3 | DC·Clean",
+   "tag": "#149 🇺🇸 US | OVH AS16276 | ↓13.8 ↑7.7Mbps | 15.204.97.195 | DC·Flag",
    "protocol": "vless",
    "settings": {
     "vnext": [
      {
-      "address": "66.163.113.9",
-      "port": 443,
+      "address": "15.204.97.195",
+      "port": 23576,
       "users": [
        {
-        "id": "03fcc618-b93d-6796-6aed-8a38c975d581",
-        "encryption": "none"
+        "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
        }
       ]
      }
@@ -3857,11 +3740,31 @@
    },
    "streamSettings": {
     "network": "tcp",
-    "security": "tls",
-    "tlsSettings": {
-     "serverName": "kuruish.org",
-     "insecure": true
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "fuck.rkn",
+     "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "shortId": "01",
+     "fingerprint": "chrome",
+     "spiderX": ""
     }
+   }
+  },
+  {
+   "tag": "#150 🇺🇸 US | Datacamp AS212238 | ↓13.6 ↑12.6Mbps | 149.40.57.135 | DC·Flag",
+   "protocol": "shadowsocks",
+   "settings": {
+    "servers": [
+     {
+      "address": "149.40.57.135",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+     }
+    ]
+   },
+   "mux": {
+    "enabled": false
    }
   },
   {
