@@ -8,7 +8,7 @@
 
 A GitHub Actions pipeline (runs daily) that fetches free proxy configs from **173 URL subscriptions** and **81 Telegram channels**, parses 9 protocols (vless / vmess / trojan / ss / hysteria2 / hysteria / tuic / socks / http), deduplicates them, and **actually connects through every single one** to separate working proxies from dead ones.
 
-Latest run: **2026-12-01 05:22:00 UTC** — 124652 unique proxies collected from 103/103 URL sources and 8/8 Telegram channels; **4522** endpoints really tested, **1076** reachable, **1038** verified working (egress IP confirmed changed) across **43 exit countries** — **379** of them on unflagged ('clean') exit IPs and **277** on residential IPs.
+Latest run: **2026-12-03 02:30:50 UTC** — 126611 unique proxies collected from 100/100 URL sources and 8/8 Telegram channels; **4537** endpoints really tested, **1114** reachable, **1091** verified working (egress IP confirmed changed) across **43 exit countries** — **114** of them on unflagged ('clean') exit IPs and **289** on residential IPs.
 
 ## How the testing works (the *really* part)
 
@@ -53,35 +53,35 @@ So `#42 🇺🇸 US → 🇩🇪 DE | Contabo AS141995 | ↓12.0 ↑1.2Mbps | 84
 
 ## Top working proxies
 
-All 1038 working proxies are published in [`subs/all.txt`](subs/all.txt); this table shows the top 25. The `name` column is exactly what your client will show (see [How to read a proxy name](#how-to-read-a-proxy-name)).
+All 1091 working proxies are published in [`subs/all.txt`](subs/all.txt); this table shows the top 25. The `name` column is exactly what your client will show (see [How to read a proxy name](#how-to-read-a-proxy-name)).
 
 | # | name | proto | entry server | latency | engine |
 |---|------|-------|--------------|---------|--------|
-| 1 | #1 🇺🇸 US | GTHost AS63023 | ↓85.9 ↑53.0Mbps | 38.107.226.5 | RES·Flag | `vmess` | `38.107.226.5:1270` | 158 ms | xray |
-| 2 | #2 🇺🇸 US | GTHost AS63023 | ↓85.1 ↑53.2Mbps | 172.111.38.246 | DC·Flag | `vmess` | `172.111.38.246:1270` | 152 ms | xray |
-| 3 | #3 🇺🇸 US | Washington DC AS63023 | ↓75.0 ↑64.4Mbps | 185.230.230.142 | DC·Flag | `ss` | `185.230.230.18:19999` | 31 ms | xray |
-| 4 | #4 🇺🇸 US | Psychz Networks AS40676 | ↓70.1 ↑65.6Mbps | 108.181.133.97 | DC·Flag | `ss` | `108.181.133.138:443` | 37 ms | xray |
-| 5 | #5 🇺🇸 US | OVH AS16276 | ↓67.2 ↑52.3Mbps | 135.148.42.13 | DC·Flag | `ss` | `135.148.42.13:8388` | 53 ms | xray |
-| 6 | #6 🇺🇸 US | GTHost AS63023 | ↓63.1 ↑58.8Mbps | 45.86.51.144 | DC·Flag | `ss` | `45.86.51.18:19999` | 26 ms | xray |
-| 7 | #7 🇺🇸 US | GTHost AS63023 | ↓62.5 ↑43.6Mbps | 67.220.95.49 | DC·Flag | `vmess` | `67.220.95.49:1270` | 89 ms | xray |
-| 8 | #8 🇺🇸 US | Wedeploy AS210699 | ↓55.9 ↑35.1Mbps | 200.102.179.179 | DC·Clean | `ss` | `200.102.179.179:8388` | 79 ms | xray |
-| 9 | #9 🇺🇸 US | GTHost AS63023 | ↓55.0 ↑32.8Mbps | 67.220.95.3 | ? | `vmess` | `67.220.95.3:18000` | 240 ms | xray |
-| 10 | #10 🇺🇸 US | GTHost AS63023 | ↓53.5 ↑27.0Mbps | 172.111.38.72 | DC·Flag | `ss` | `172.111.38.72:19999` | 28 ms | xray |
-| 11 | #11 🇺🇸 US | OVH AS16276 | ↓53.3 ↑59.1Mbps | 40.160.86.43 | DC·Clean | `ss` | `40.160.86.43:8388` | 40 ms | xray |
-| 12 | #12 🇺🇸 US | Datacamp AS212238 | ↓53.0 ↑40.4Mbps | 37.19.198.236 | DC·Flag | `ss` | `37.19.198.236:443` | 64 ms | xray |
-| 13 | #13 🇺🇸 US | Datacamp AS212238 | ↓52.6 ↑39.2Mbps | 37.19.198.244 | DC·Flag | `ss` | `37.19.198.244:443` | 51 ms | xray |
-| 14 | #14 🇺🇸 US | Datacamp AS212238 | ↓51.8 ↑40.3Mbps | 37.19.198.160 | DC·Flag | `ss` | `37.19.198.160:443` | 55 ms | xray |
-| 15 | #15 🇺🇸 US | Datacamp AS212238 | ↓49.1 ↑32.0Mbps | 149.40.57.134 | DC·Flag | `ss` | `149.40.57.134:19999` | 61 ms | xray |
-| 16 | #16 🇺🇸 US | Clouvider AS62240 | ↓45.0 ↑20.6Mbps | 185.195.57.174 | DC·Flag | `vless` | `169.40.42.74:443` | 156 ms | xray |
-| 17 | #17 🇺🇸 US | Clouvider AS62240 | ↓43.8 ↑27.3Mbps | 45.144.112.55 | DC·Flag | `vless` | `45.144.112.55:443` | 218 ms | xray |
-| 18 | #18 🇺🇸 US | Clouvider AS62240 | ↓43.4 ↑18.4Mbps | 45.144.112.54 | DC·Flag | `vless` | `169.40.42.202:443` | 139 ms | xray |
-| 19 | #19 🇺🇸 US | Baykov Ilya Sergeevich AS41745 | ↓43.4 ↑26.7Mbps | 185.95.231.156 | RES·Flag | `vless` | `185.95.231.156:443` | 72 ms | xray |
-| 20 | #20 🇺🇸 US | New Jersey AS63023 | ↓43.1 ↑23.6Mbps | 193.151.163.139 | DC·Flag | `ss` | `193.151.163.18:19999` | 50 ms | xray |
-| 21 | #21 🇺🇸 US | Datacamp AS212238 | ↓42.1 ↑31.8Mbps | 149.40.57.133 | DC·Flag | `ss` | `149.40.57.133:19999` | 60 ms | xray |
-| 22 | #22 🇺🇸 US | Datacamp AS212238 | ↓41.4 ↑32.9Mbps | 149.40.57.138 | DC·Flag | `ss` | `149.40.57.138:19999` | 62 ms | xray |
-| 23 | #23 🇺🇸 US | Clouvider AS62240 | ↓39.4 ↑27.0Mbps | 162.120.69.88 | RES·Flag | `vless` | `169.40.42.163:443` | 698 ms | xray |
-| 24 | #24 🇺🇸 US | OVH AS16276 | ↓38.8 ↑25.8Mbps | 15.204.246.108 | DC·Flag | `ss` | `15.204.246.108:8881` | 39 ms | xray |
-| 25 | #25 🇺🇸 US | GTHost AS63023 | ↓38.7 ↑20.6Mbps | 38.91.100.16 | DC·Flag | `vmess` | `38.91.100.16:1270` | 183 ms | xray |
+| 1 | #1 🇺🇸 US | GTHost AS63023 | ↓48.0 ↑?Mbps | 38.128.66.241 | DC·Flag | `vmess` | `38.128.66.241:1270` | 4955 ms | xray |
+| 2 | #2 🇺🇸 US | GTHost AS63023 | ↓46.8 ↑11.8Mbps | 38.128.66.249 | DC·Flag | `vmess` | `38.128.66.249:1270` | 130 ms | xray |
+| 3 | #3 🇺🇸 US | GTHost AS63023 | ↓34.5 ↑32.0Mbps | 38.64.138.135 | RES·Flag | `vmess` | `38.64.138.135:1270` | 111 ms | xray |
+| 4 | #4 🇺🇸 US | GTHost AS63023 | ↓32.9 ↑20.7Mbps | 216.106.178.169 | RES·Flag | `ss` | `216.106.178.169:19999` | 143 ms | xray |
+| 5 | #5 🇺🇸 US | GTHost AS63023 | ↓31.9 ↑36.5Mbps | 38.128.66.212 | DC·Flag | `vmess` | `38.128.66.212:1270` | 123 ms | xray |
+| 6 | #6 🇺🇸 US | Datacamp AS60068 | ↓31.6 ↑?Mbps | 156.146.38.168 | DC·Flag | `ss` | `156.146.38.168:443` | 161 ms | xray |
+| 7 | #7 🇺🇸 US | velia.net AS30083 | ↓30.0 ↑7.8Mbps | 148.72.168.41 | DC·Clean | `ss` | `148.72.168.41:11675` | 89 ms | xray |
+| 8 | #8 🇺🇸 US | GTHost AS63023 | ↓29.6 ↑29.8Mbps | 162.251.61.46 | DC·Flag | `vmess` | `162.251.61.46:1270` | 107 ms | xray |
+| 9 | #9 🇺🇸 US | Datacamp AS60068 | ↓29.5 ↑19.2Mbps | 156.146.38.170 | DC·Flag | `ss` | `156.146.38.170:443` | 197 ms | xray |
+| 10 | #10 🇺🇸 US | Psychz Networks AS40676 | ↓28.4 ↑28.5Mbps | 199.71.214.201 | DC·Flag | `ss` | `108.181.88.2:443` | 77 ms | xray |
+| 11 | #11 🇺🇸 US | IONOS SE AS8560 | ↓27.9 ↑14.4Mbps | 69.48.201.136 | DC·Flag | `vless` | `69.48.201.136:30016` | 150 ms | singbox |
+| 12 | #12 🇺🇸 US | GTHost AS63023 | ↓26.7 ↑16.8Mbps | 38.64.138.187 | RES·Flag | `vmess` | `38.64.138.187:1270` | 116 ms | xray |
+| 13 | #13 🇺🇸 US | GTHost AS63023 | ↓26.4 ↑35.5Mbps | 67.220.73.167 | DC·Flag | `ss` | `67.220.73.247:443` | 309 ms | xray |
+| 14 | #14 🇺🇸 US | GTHost AS63023 | ↓26.3 ↑12.4Mbps | 38.107.226.140 | RES·Flag | `ss` | `38.107.226.140:19999` | 83 ms | xray |
+| 15 | #15 🇺🇸 US | GTHost AS63023 | ↓26.1 ↑?Mbps | 38.128.66.32 | DC·Flag | `ss` | `38.128.66.32:19999` | 100 ms | xray |
+| 16 | #16 🇺🇸 US | Datacamp AS212238 | ↓25.9 ↑6.1Mbps | 149.40.57.135 | DC·Flag | `vless` | `149.40.57.135:52014` | 132 ms | xray |
+| 17 | #17 🇨🇦 CA | Leaseweb Canada AS32613 | ↓25.4 ↑?Mbps | 184.107.106.78 | DC·Flag | `ss` | `184.107.106.78:8388` | 144 ms | xray |
+| 18 | #18 🇺🇸 US | Datacamp AS212238 | ↓25.0 ↑3.5Mbps | 37.19.198.244 | DC·Flag | `ss` | `37.19.198.244:443` | 142 ms | xray |
+| 19 | #19 🇺🇸 US | IONOS SE AS8560 | ↓24.7 ↑19.9Mbps | 69.48.201.136 | DC·Flag | `vless` | `uspanel.unixzone.us:30016` | 177 ms | singbox |
+| 20 | #20 🇺🇸 US | DigitalOcean AS14061 | ↓24.6 ↑12.2Mbps | 138.197.89.234 | DC·Flag | `ss` | `138.197.89.234:28960` | 132 ms | xray |
+| 21 | #21 🇺🇸 US | OVH AS16276 | ↓24.5 ↑17.0Mbps | 40.160.86.43 | DC·Flag | `ss` | `40.160.86.43:8388` | 117 ms | xray |
+| 22 | #22 🇺🇸 US | HostPapa AS36352 | ↓24.1 ↑11.6Mbps | 107.175.76.215 | DC·Clean | `vmess` | `107.175.76.215:1288` | 152 ms | singbox |
+| 23 | #23 🇺🇸 US | GTHost AS63023 | ↓24.0 ↑10.4Mbps | 172.111.38.246 | DC·Flag | `vmess` | `172.111.38.246:1270` | 215 ms | xray |
+| 24 | #24 🇺🇸 US | GTHost AS63023 | ↓23.4 ↑?Mbps | 38.64.138.135 | RES·Flag | `ss` | `38.64.138.135:19999` | 47 ms | xray |
+| 25 | #25 🇺🇸 US | GTHost AS63023 | ↓23.4 ↑12.1Mbps | 167.88.63.99 | DC·Flag | `vmess` | `167.88.63.99:1270` | 127 ms | xray |
 
 ## Exit locations — which countries work
 
@@ -89,49 +89,49 @@ Every working proxy, grouped by the country of its **verified exit IP** (phase 2
 
 | country | working | avg speed | best latency | share | list |
 |---------|--------:|----------:|-------------:|------:|------|
-| 🇺🇸 United States | 286 | 18.8 Mbps | 26 ms | 28% | [`US.txt`](subs/by-country/US.txt) |
-| 🇳🇱 Netherlands | 168 | 7.1 Mbps | 284 ms | 16% | [`NL.txt`](subs/by-country/NL.txt) |
-| 🇯🇵 Japan | 166 | 2.8 Mbps | 466 ms | 16% | [`JP.txt`](subs/by-country/JP.txt) |
-| 🇩🇪 Germany | 83 | 6.7 Mbps | 283 ms | 8% | [`DE.txt`](subs/by-country/DE.txt) |
-| 🇬🇧 United Kingdom | 42 | 7.1 Mbps | 254 ms | 4% | [`GB.txt`](subs/by-country/GB.txt) |
-| 🇫🇷 France | 37 | 7.6 Mbps | 306 ms | 4% | [`FR.txt`](subs/by-country/FR.txt) |
-| 🇨🇦 Canada | 26 | 10.9 Mbps | 80 ms | 3% | [`CA.txt`](subs/by-country/CA.txt) |
-| 🇸🇬 Singapore | 26 | 3.0 Mbps | 677 ms | 3% | [`SG.txt`](subs/by-country/SG.txt) |
-| 🇭🇰 Hong Kong | 22 | 2.5 Mbps | 645 ms | 2% | [`HK.txt`](subs/by-country/HK.txt) |
-| 🇮🇱 Israel | 16 | 4.1 Mbps | 407 ms | 2% | [`IL.txt`](subs/by-country/IL.txt) |
-| 🇫🇮 Finland | 16 | 5.8 Mbps | 437 ms | 2% | [`FI.txt`](subs/by-country/FI.txt) |
-| 🇮🇹 Italy | 15 | 7.4 Mbps | 330 ms | 1% | [`IT.txt`](subs/by-country/IT.txt) |
-| 🇵🇱 Poland | 12 | 5.3 Mbps | 448 ms | 1% | [`PL.txt`](subs/by-country/PL.txt) |
-| 🇰🇷 South Korea | 12 | 4.3 Mbps | 614 ms | 1% | [`KR.txt`](subs/by-country/KR.txt) |
-| 🇨🇭 Switzerland | 11 | 7.1 Mbps | 335 ms | 1% | [`CH.txt`](subs/by-country/CH.txt) |
-| 🇸🇪 Sweden | 11 | 6.6 Mbps | 397 ms | 1% | [`SE.txt`](subs/by-country/SE.txt) |
-| 🇷🇺 Russia | 11 | 4.6 Mbps | 642 ms | 1% | [`RU.txt`](subs/by-country/RU.txt) |
-| 🇪🇸 Spain | 10 | 3.6 Mbps | 422 ms | 1% | [`ES.txt`](subs/by-country/ES.txt) |
-| 🇮🇳 India | 8 | 2.2 Mbps | 807 ms | 1% | [`IN.txt`](subs/by-country/IN.txt) |
-| 🇧🇾 BY | 7 | 5.5 Mbps | 525 ms | 1% | [`BY.txt`](subs/by-country/BY.txt) |
-| 🇪🇪 Estonia | 5 | 6.8 Mbps | 461 ms | 0% | [`EE.txt`](subs/by-country/EE.txt) |
-| 🇰🇿 Kazakhstan | 5 | 3.7 Mbps | 1029 ms | 0% | [`KZ.txt`](subs/by-country/KZ.txt) |
-| 🇧🇷 Brazil | 4 | 7.1 Mbps | 529 ms | 0% | [`BR.txt`](subs/by-country/BR.txt) |
-| 🇹🇼 Taiwan | 4 | 3.2 Mbps | 806 ms | 0% | [`TW.txt`](subs/by-country/TW.txt) |
-| 🇻🇳 Vietnam | 4 | 2.4 Mbps | 1170 ms | 0% | [`VN.txt`](subs/by-country/VN.txt) |
-| 🇦🇹 Austria | 3 | 8.1 Mbps | 352 ms | 0% | [`AT.txt`](subs/by-country/AT.txt) |
-| 🇿🇦 South Africa | 3 | 4.0 Mbps | 811 ms | 0% | [`ZA.txt`](subs/by-country/ZA.txt) |
-| 🇹🇭 Thailand | 3 | 2.9 Mbps | 790 ms | 0% | [`TH.txt`](subs/by-country/TH.txt) |
-| 🇱🇰 LK | 3 | 2.5 Mbps | 1145 ms | 0% | [`LK.txt`](subs/by-country/LK.txt) |
-| 🇲🇽 Mexico | 2 | 10.0 Mbps | 218 ms | 0% | [`MX.txt`](subs/by-country/MX.txt) |
-| 🇷🇴 Romania | 2 | 4.6 Mbps | 640 ms | 0% | [`RO.txt`](subs/by-country/RO.txt) |
-| 🇦🇪 UAE | 2 | 4.7 Mbps | 856 ms | 0% | [`AE.txt`](subs/by-country/AE.txt) |
-| 🇦🇺 Australia | 2 | 3.8 Mbps | 904 ms | 0% | [`AU.txt`](subs/by-country/AU.txt) |
-| 🇨🇳 China | 2 | 2.4 Mbps | 1081 ms | 0% | [`CN.txt`](subs/by-country/CN.txt) |
-| 🇧🇬 Bulgaria | 1 | 6.7 Mbps | 594 ms | 0% | [`BG.txt`](subs/by-country/BG.txt) |
-| 🇱🇻 Latvia | 1 | 6.6 Mbps | 613 ms | 0% | [`LV.txt`](subs/by-country/LV.txt) |
-| 🇨🇾 Cyprus | 1 | 6.4 Mbps | 566 ms | 0% | [`CY.txt`](subs/by-country/CY.txt) |
-| 🇧🇪 Belgium | 1 | 4.5 Mbps | 866 ms | 0% | [`BE.txt`](subs/by-country/BE.txt) |
-| 🇨🇿 Czechia | 1 | 3.2 Mbps | 903 ms | 0% | [`CZ.txt`](subs/by-country/CZ.txt) |
-| 🇪🇬 Egypt | 1 | 1.6 Mbps | 595 ms | 0% | [`EG.txt`](subs/by-country/EG.txt) |
-| 🇬🇷 Greece | 1 | 1.3 Mbps | 6673 ms | 0% | [`GR.txt`](subs/by-country/GR.txt) |
-| 🇹🇷 Turkey | 1 | - | 598 ms | 0% | [`TR.txt`](subs/by-country/TR.txt) |
-| 🇲🇾 Malaysia | 1 | - | 7942 ms | 0% | [`MY.txt`](subs/by-country/MY.txt) |
+| 🇺🇸 United States | 274 | 13.5 Mbps | 47 ms | 25% | [`US.txt`](subs/by-country/US.txt) |
+| 🇯🇵 Japan | 170 | 3.4 Mbps | 403 ms | 16% | [`JP.txt`](subs/by-country/JP.txt) |
+| 🇳🇱 Netherlands | 161 | 5.8 Mbps | 332 ms | 15% | [`NL.txt`](subs/by-country/NL.txt) |
+| 🇩🇪 Germany | 115 | 5.3 Mbps | 357 ms | 11% | [`DE.txt`](subs/by-country/DE.txt) |
+| 🇭🇰 Hong Kong | 59 | 3.8 Mbps | 592 ms | 5% | [`HK.txt`](subs/by-country/HK.txt) |
+| 🇫🇷 France | 40 | 5.5 Mbps | 364 ms | 4% | [`FR.txt`](subs/by-country/FR.txt) |
+| 🇬🇧 United Kingdom | 37 | 5.9 Mbps | 314 ms | 3% | [`GB.txt`](subs/by-country/GB.txt) |
+| 🇨🇦 Canada | 31 | 8.2 Mbps | 111 ms | 3% | [`CA.txt`](subs/by-country/CA.txt) |
+| 🇸🇬 Singapore | 26 | 3.4 Mbps | 598 ms | 2% | [`SG.txt`](subs/by-country/SG.txt) |
+| 🇫🇮 Finland | 22 | 5.2 Mbps | 450 ms | 2% | [`FI.txt`](subs/by-country/FI.txt) |
+| 🇵🇱 Poland | 19 | 4.5 Mbps | 507 ms | 2% | [`PL.txt`](subs/by-country/PL.txt) |
+| 🇨🇭 Switzerland | 16 | 5.3 Mbps | 404 ms | 1% | [`CH.txt`](subs/by-country/CH.txt) |
+| 🇮🇹 Italy | 14 | 6.8 Mbps | 391 ms | 1% | [`IT.txt`](subs/by-country/IT.txt) |
+| 🇰🇷 South Korea | 12 | 4.4 Mbps | 577 ms | 1% | [`KR.txt`](subs/by-country/KR.txt) |
+| 🇸🇪 Sweden | 11 | 6.1 Mbps | 413 ms | 1% | [`SE.txt`](subs/by-country/SE.txt) |
+| 🇷🇺 Russia | 8 | 4.5 Mbps | 658 ms | 1% | [`RU.txt`](subs/by-country/RU.txt) |
+| 🇮🇳 India | 8 | 2.7 Mbps | 855 ms | 1% | [`IN.txt`](subs/by-country/IN.txt) |
+| 🇧🇾 BY | 7 | 5.4 Mbps | 610 ms | 1% | [`BY.txt`](subs/by-country/BY.txt) |
+| 🇦🇹 Austria | 6 | 6.4 Mbps | 442 ms | 1% | [`AT.txt`](subs/by-country/AT.txt) |
+| 🇰🇿 Kazakhstan | 6 | 3.7 Mbps | 1144 ms | 1% | [`KZ.txt`](subs/by-country/KZ.txt) |
+| 🇪🇸 Spain | 5 | 5.6 Mbps | 566 ms | 0% | [`ES.txt`](subs/by-country/ES.txt) |
+| 🇪🇪 Estonia | 4 | 5.7 Mbps | 545 ms | 0% | [`EE.txt`](subs/by-country/EE.txt) |
+| 🇧🇷 Brazil | 4 | 5.9 Mbps | 620 ms | 0% | [`BR.txt`](subs/by-country/BR.txt) |
+| 🇻🇳 Vietnam | 4 | 2.5 Mbps | 1035 ms | 0% | [`VN.txt`](subs/by-country/VN.txt) |
+| 🇲🇽 Mexico | 3 | 14.9 Mbps | 236 ms | 0% | [`MX.txt`](subs/by-country/MX.txt) |
+| 🇦🇪 UAE | 3 | 2.6 Mbps | 851 ms | 0% | [`AE.txt`](subs/by-country/AE.txt) |
+| 🇲🇾 Malaysia | 3 | 4.3 Mbps | 831 ms | 0% | [`MY.txt`](subs/by-country/MY.txt) |
+| 🇹🇼 Taiwan | 3 | 3.6 Mbps | 697 ms | 0% | [`TW.txt`](subs/by-country/TW.txt) |
+| 🇱🇰 LK | 3 | 3.6 Mbps | 932 ms | 0% | [`LK.txt`](subs/by-country/LK.txt) |
+| 🇿🇦 South Africa | 2 | 3.8 Mbps | 884 ms | 0% | [`ZA.txt`](subs/by-country/ZA.txt) |
+| 🇦🇺 Australia | 2 | 2.7 Mbps | 815 ms | 0% | [`AU.txt`](subs/by-country/AU.txt) |
+| 🇨🇳 China | 2 | 1.7 Mbps | 826 ms | 0% | [`CN.txt`](subs/by-country/CN.txt) |
+| 🇨🇴 Colombia | 1 | 8.9 Mbps | 467 ms | 0% | [`CO.txt`](subs/by-country/CO.txt) |
+| 🇧🇪 Belgium | 1 | 5.9 Mbps | 753 ms | 0% | [`BE.txt`](subs/by-country/BE.txt) |
+| 🇷🇴 Romania | 1 | 5.8 Mbps | 547 ms | 0% | [`RO.txt`](subs/by-country/RO.txt) |
+| 🇧🇬 Bulgaria | 1 | 5.8 Mbps | 681 ms | 0% | [`BG.txt`](subs/by-country/BG.txt) |
+| 🇪🇬 Egypt | 1 | 5.4 Mbps | 682 ms | 0% | [`EG.txt`](subs/by-country/EG.txt) |
+| 🇳🇴 Norway | 1 | 5.3 Mbps | 760 ms | 0% | [`NO.txt`](subs/by-country/NO.txt) |
+| 🇹🇷 Turkey | 1 | 4.8 Mbps | 854 ms | 0% | [`TR.txt`](subs/by-country/TR.txt) |
+| 🇨🇿 Czechia | 1 | 4.3 Mbps | 872 ms | 0% | [`CZ.txt`](subs/by-country/CZ.txt) |
+| 🇵🇭 Philippines | 1 | 3.8 Mbps | 1009 ms | 0% | [`PH.txt`](subs/by-country/PH.txt) |
+| 🇨🇱 Chile | 1 | 1.6 Mbps | 584 ms | 0% | [`CL.txt`](subs/by-country/CL.txt) |
+| 🇦🇱 AL | 1 | - | 573 ms | 0% | [`AL.txt`](subs/by-country/AL.txt) |
 
 A `??` exit means the geo lookup could not resolve the exit IP. Base64 variants of every country file sit next to them as `<CC>.base64.txt`.
 
@@ -139,13 +139,13 @@ A `??` exit means the geo lookup could not resolve the exit IP. Base64 variants 
 
 | protocol | tested | alive | working | alive rate |
 |----------|-------:|------:|--------:|-----------:|
-| `vless` | 2716 | 524 | 499 | 19% |
-| `ss` | 599 | 343 | 338 | 57% |
-| `vmess` | 1042 | 162 | 154 | 16% |
-| `hysteria2` | 61 | 42 | 42 | 69% |
-| `trojan` | 99 | 3 | 3 | 3% |
-| `socks` | 3 | 2 | 2 | 67% |
-| `http` | 2 | 0 | 0 | 0% |
+| `vless` | 2629 | 485 | 467 | 18% |
+| `ss` | 600 | 371 | 370 | 62% |
+| `vmess` | 1104 | 166 | 163 | 15% |
+| `hysteria2` | 103 | 86 | 85 | 83% |
+| `trojan` | 95 | 5 | 5 | 5% |
+| `socks` | 3 | 1 | 1 | 33% |
+| `http` | 3 | 0 | 0 | 0% |
 
 Per-protocol working lists: [`subs/by-proto/`](subs/by-proto/) (one `vless.txt`, `vmess.txt`, ... per protocol, plus `.base64.txt` variants).
 
@@ -155,55 +155,56 @@ Which core verified each working proxy. The engine fallback means a proxy that f
 
 | engine | working | note |
 |--------|--------:|------|
-| Xray-core | 895 | [`allxray.txt`](subs/by-engine/allxray.txt) |
-| sing-box | 141 | [`allsingbox.txt`](subs/by-engine/allsingbox.txt) |
-| direct (curl) | 2 | plain http/socks, [`alldirect.txt`](subs/by-engine/alldirect.txt) |
+| Xray-core | 943 | [`allxray.txt`](subs/by-engine/allxray.txt) |
+| sing-box | 147 | [`allsingbox.txt`](subs/by-engine/allsingbox.txt) |
+| direct (curl) | 1 | plain http/socks, [`alldirect.txt`](subs/by-engine/alldirect.txt) |
 
 ## Speed & latency profile
 
 | speed tier | proxies |
 |-----------|--------:|
-| >= 5 Mbps | 524 |
-| 1 - 5 Mbps | 252 |
-| 0.25 - 1 Mbps | 42 |
+| >= 5 Mbps | 552 |
+| 1 - 5 Mbps | 316 |
+| 0.25 - 1 Mbps | 57 |
 | < 0.25 Mbps | 0 |
-| unmeasured | 220 |
+| unmeasured | 166 |
 
-Latency (phase-1 HTTPS round trip): median **503 ms**, p90 **3259 ms**. 38 proxies passed connectivity but failed egress verification (leaked the runner IP or broke on the exit check) and are excluded.
+Latency (phase-1 HTTPS round trip): median **578 ms**, p90 **3072 ms**. 23 proxies passed connectivity but failed egress verification (leaked the runner IP or broke on the exit check) and are excluded.
 
 ## Source health
 
-110 active, 144 auto-retired (10 fetch failures / 10 all-dead runs / 10 days without anything new). Best contributors this run:
+108 active, 146 auto-retired (10 fetch failures / 10 all-dead runs / 10 days without anything new). Best contributors this run:
 
 | source | kind | tested | alive | new this run |
 |--------|------|-------:|------:|-------------:|
-| `EV` | url | 870 | 742 | 2840 |
-| `SK` | url | 935 | 645 | 3853 |
-| `NK` | url | 863 | 574 | 0 |
-| `Ni` | url | 478 | 378 | 3 |
-| `EV-VL` | url | 449 | 349 | 0 |
-| `RD-SS` | url | 541 | 318 | 615 |
-| `HP` | url | 361 | 301 | 46 |
-| `F0` | url | 314 | 288 | 16 |
-| `EV-SS` | url | 293 | 281 | 24 |
-| `AG-PL` | url | 479 | 258 | 956 |
-| `AN` | url | 210 | 200 | 92 |
-| `RD-VL` | url | 2204 | 182 | 3552 |
-| `HC` | url | 1152 | 181 | 177 |
-| `ST-VL` | url | 2178 | 152 | 498 |
-| `ET` | url | 196 | 146 | 1612 |
-| `IG` | url | 159 | 136 | 639 |
-| `RD-VM` | url | 578 | 120 | 4009 |
-| `AZN` | url | 147 | 108 | 143 |
-| `LA` | url | 749 | 104 | 15248 |
-| `SB` | url | 2379 | 102 | 1 |
+| `EV` | url | 1154 | 879 | 5481 |
+| `NK` | url | 997 | 672 | 3133 |
+| `SK` | url | 841 | 519 | 0 |
+| `Ni` | url | 503 | 422 | 42 |
+| `EV-VL` | url | 642 | 406 | 0 |
+| `HP` | url | 435 | 364 | 27 |
+| `EV-SS` | url | 364 | 352 | 266 |
+| `RD-SS` | url | 517 | 329 | 313 |
+| `F0` | url | 297 | 293 | 4 |
+| `AG-PL` | url | 476 | 269 | 1431 |
+| `ET` | url | 283 | 206 | 1411 |
+| `AN` | url | 204 | 198 | 7 |
+| `HC` | url | 1142 | 187 | 362 |
+| `IG` | url | 192 | 172 | 525 |
+| `RD-VL` | url | 1987 | 138 | 3588 |
+| `RD-VM` | url | 524 | 122 | 4048 |
+| `ST-VL` | url | 1926 | 112 | 734 |
+| `LA` | url | 735 | 102 | 14604 |
+| `AZN` | url | 139 | 98 | 121 |
+| `EV-VM` | url | 115 | 95 | 623 |
 
 ## History
 
-working per run (last 30): ▆▆▆▆█▆▆▇█████████████▇▇█▇█████
+working per run (last 30): ▆▆▆█▆▆▇█████████████▇▇█▇██████
 
 | date (UTC) | tested | alive | working | avg ↓ | max ↓ | avg ↑ | clean |
 |------------|-------:|------:|--------:|----:|----:|----:|------:|
+| 2026-12-03 03:09 | 4537 | 1114 | 1091 | 7.3M | 48.0M | 4.6M | 114 |
 | 2026-12-01 06:05 | 4522 | 1076 | 1038 | 9.9M | 85.9M | 6.5M | 379 |
 | 2026-11-30 05:26 | 4517 | 1135 | 1097 | 7.7M | 49.0M | 4.7M | 406 |
 | 2026-11-29 05:01 | 4522 | 1108 | 1075 | 8.2M | 113.9M | 5.8M | 407 |
@@ -218,7 +219,6 @@ working per run (last 30): ▆▆▆▆█▆▆▇█████████�
 | 2026-11-20 03:37 | 4517 | 1203 | 1171 | 8.6M | 61.0M | - | - |
 | 2026-11-19 03:39 | 4520 | 1168 | 1134 | 10.2M | 73.9M | - | - |
 | 2026-11-17 03:38 | 4521 | 1198 | 1174 | 10.0M | 83.1M | - | - |
-| 2026-11-16 03:41 | 4523 | 1137 | 1100 | 10.3M | 83.4M | - | - |
 
 ## Subscription files
 
@@ -226,13 +226,13 @@ Everything under [`subs/`](subs/) is regenerated every run. Plain lists are one 
 
 | file | contents | direct subscription URL |
 |------|----------|--------------------------|
-| [`all.txt`](subs/all.txt) | ALL working proxies, ranked by speed (1038) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt` |
+| [`all.txt`](subs/all.txt) | ALL working proxies, ranked by speed (1091) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt` |
 | [`all.base64.txt`](subs/all.base64.txt) | same, base64 | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.base64.txt` |
 | [`top150.txt`](subs/top150.txt) | top 150 ranked (150) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/top150.txt` |
 | [`top150.base64.txt`](subs/top150.base64.txt) | same, base64 | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/top150.base64.txt` |
 | [`by-proto/`](subs/by-proto/) | one list per protocol (6 protocols) | ...`/subs/by-proto/<proto>.txt` |
-| [`by-engine/allxray.txt`](subs/by-engine/allxray.txt) | verified on Xray (895) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allxray.txt` |
-| [`by-engine/allsingbox.txt`](subs/by-engine/allsingbox.txt) | verified on sing-box (141) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allsingbox.txt` |
+| [`by-engine/allxray.txt`](subs/by-engine/allxray.txt) | verified on Xray (943) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allxray.txt` |
+| [`by-engine/allsingbox.txt`](subs/by-engine/allsingbox.txt) | verified on sing-box (147) | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allsingbox.txt` |
 | [`by-country/`](subs/by-country/) | one list per exit country (43 countries, e.g. [`US.txt`](subs/by-country/US.txt), [`DE.txt`](subs/by-country/DE.txt)) | ...`/subs/by-country/<CC>.txt` |
 | [`sing-box-client.json`](subs/sing-box-client.json) | top 150 as a ready-to-run sing-box client config | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/sing-box-client.json` |
 | [`xray-client.json`](subs/xray-client.json) | top 150 as a ready-to-run xray client config | `https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/xray-client.json` |
@@ -262,7 +262,7 @@ archive/            gz snapshots of every collection
 
 ## Why most "free proxy lists" lie
 
-The typical aggregator relists whatever it scraped, so 80-95% of entries are dead within hours — this run found **76% unreachable** and **77% unusable** overall. Only tunnels that completed a real HTTPS handshake, returned a verifiable foreign exit IP, and moved a 1 MB download **and** a 512 KB upload through the tunnel are counted as working here.
+The typical aggregator relists whatever it scraped, so 80-95% of entries are dead within hours — this run found **75% unreachable** and **76% unusable** overall. Only tunnels that completed a real HTTPS handshake, returned a verifiable foreign exit IP, and moved a 1 MB download **and** a 512 KB upload through the tunnel are counted as working here.
 
 ## Disclaimers
 
