@@ -41,3 +41,4 @@
 {"ts":1796016373,"date":"2026-11-30 05:26","tested":4517,"alive":1135,"working":1097,"unique":124738,"avg_kbps":7663,"max_kbps":48981,"avg_up_kbps":4702,"clean":406,"duration_s":2874}
 {"ts":1796105139,"date":"2026-12-01 06:05","tested":4522,"alive":1076,"working":1038,"unique":124652,"avg_kbps":9894,"max_kbps":85863,"avg_up_kbps":6506,"clean":379,"duration_s":2594}
 {"ts":1796267389,"date":"2026-12-03 03:09","tested":4537,"alive":1114,"working":1091,"unique":126611,"avg_kbps":7290,"max_kbps":48037,"avg_up_kbps":4625,"clean":114,"duration_s":2303}
+{"ts":1796360852,"date":"2026-12-04 05:07","tested":4523,"alive":1050,"working":1017,"unique":126361,"avg_kbps":7019,"max_kbps":30122,"avg_up_kbps":4258,"clean":97,"duration_s":2357}
