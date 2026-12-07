@@ -1,0 +1,1 @@
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?encryption=none&security=none&type=ws&host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya#%23505%20%F0%9F%87%B9%F0%9F%87%AD%20TH%20%7C%20Siamdata%20Communication%20AS56309%20%7C%20%E2%86%934.0%20%E2%86%911.8Mbps%20%7C%20119.10.137.235%20%7C%20RES%C2%B7Flag
